@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-29T11:27:33.191Z",
+  "generatedAt": "2026-11-29T22:00:27.486Z",
   "windowDays": 21,
   "items": [
     {
-      "id": "A00002-156791118",
-      "dept": "교육부",
+      "id": "A00033-156791274",
+      "dept": "과기정통부",
       "category": "정책예고",
-      "title": "국립대학 양성평등 추진 성과공유회 개최",
-      "desc": "",
-      "date": "2026-11-27",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791118&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "정주원",
+      "title": "우리나라 `25년 연구개발 투자(정부+민간) 총 139조 원",
+      "desc": "우리나라 `25년 연구개발 투자(정부+민간) 총 139조 원 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791274&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "이수연",
       "status": "신규",
       "priority": "낮음",
       "due": null,
@@ -49,52 +49,6 @@
       "actionable": false
     },
     {
-      "id": "A00033-156791248",
-      "dept": "과기정통부",
-      "category": "정책예고",
-      "title": "제5회 K-디지털 그랜드 챔피언십 개최… 대한민국 대표 인공지능 창업 초기 기업 발굴&middot;육성",
-      "desc": "제5회 K-디지털 그랜드 챔피언십 개최… 대한민국 대표 인공지능 창업 초기 기업 발굴&middot;육성 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
-      "date": "2026-11-27",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791248&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "이수연",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
-      "id": "A00033-156791247",
-      "dept": "과기정통부",
-      "category": "정책예고",
-      "title": "대학(원)생이 설계한 반도체, 실제 칩으로 선보여 - 과기정통부, 「제2회 내 칩 경진대회」 개최 -",
-      "desc": "- 디 지털 &middot; 아날로그 &middot; 혼성신호부터 인공지능 연산 &middot; 메모리까지 다양한 칩 성과 공유 - - 학생들이 직접 설계해 공공 나노팹에서 제작한 실물 칩 현장 전시 - - 대상 2 개 팀 등 본선 진출 14 개 팀 시상 , 반도체 원...",
-      "date": "2026-11-27",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791247&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "이수연",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
       "id": "A00032-156791117",
       "dept": "중기부",
       "category": "정책예고",
@@ -103,29 +57,6 @@
       "date": "2026-11-27",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791117&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "owner": "서원석",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
-      "id": "A00002-156791236",
-      "dept": "교육부",
-      "category": "정책예고",
-      "title": "(관계부처합동) 교원 대상 무고성 아동학대 신고 제도 개선 방안",
-      "desc": "",
-      "date": "2026-11-26",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791236&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "정주원",
       "status": "신규",
       "priority": "낮음",
       "due": null,
@@ -258,6 +189,54 @@
   ],
   "excludedItems": [
     {
+      "dept": "교육부",
+      "title": "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최",
+      "desc": "",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791265&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "교육부",
+      "title": "데이터로 읽는 우리 교육 제19호 발간",
+      "desc": "",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791266&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "교육부",
+      "title": "2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련",
+      "desc": "",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791263&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "동해에 1.2GW AI 데이터센터 첫 삽…2029년 가동 목표",
+      "desc": "",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976705&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+      "desc": "- ' 전환 &middot; 성장 ', ' 혁신 &middot; 신뢰 ' 2 개 주제로 13 개 행사 (11.30.~12.4.) , 약 2 만 5 천 명 참석 예상 - - 소프트웨어 산업인의 날 , 인공지능 × 소프트웨이브 , 소프트웨어 산업전망 학술회의...",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791273&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
+      "desc": "구제역 중앙사고수습본부 ( 본부장 송미령 농림축산식품부 장관 , 이하 ' 중수본 ') 는 11 월 29 일 ( 일 ) 인천 강화군 기존 방역지역 내 예찰 검사에서 소 ( 牛 ) 농장 4 호에서 구제역이 추가 확인되어 방 역관리를 강화한다고 밝혔다 . 1....",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791324&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
       "dept": "과기정통부",
       "title": "[보도참고] 초대형 사업 인공지능 데이터센터, 동해에서 떠오르다",
       "desc": "- 동해 1.2GW 급 GS 인공지능 데이터센터 착공식 개최 - - GS, 동해 인공지능 데이터센터 구축 및 지역상생 계획 공개 - - 과기정통부 , 인공지능 데이터센터 생태계 활성화를 위한 정책적 지원 본격화 -",
@@ -279,14 +258,6 @@
       "desc": "",
       "date": "2026-11-27",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976652&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다",
-      "desc": "",
-      "date": "2026-11-27",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791179&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -319,14 +290,6 @@
       "desc": "고병원성 조류인플루엔자 중앙사고수습본부 ( 본부장 송미령 농림축산식품부 장관 , 이하 ' 중수본 ') 는 11 월 27 일 ( 금 ) 전남광주통합특별시 나주 소재 육용오 리 농장 (1 만 9 천 여 마리 ) 에서 H5N9 형 고병원성 조류인플루엔자가 확진 ...",
       "date": "2026-11-27",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791237&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "아이들과 함께 과일왕국에서 만나요!",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 11 월 27 일 ( 금 ) 부터 29 일 ( 일 ) 까지 3 일간 대전 컨벤션센터 (DCC) 제 2 전시장에서 &#xFF62; 2026 대한민국 과 일산업대전 ( 이하 ' 과일산...",
-      "date": "2026-11-27",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791227&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -535,14 +498,6 @@
       "desc": "",
       "date": "2026-11-12",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975563&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "한국 '디지털·AI 경쟁력' 세계 10위…전년 대비 8단계 ↑",
-      "desc": "",
-      "date": "2026-11-11",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975521&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
