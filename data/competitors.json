@@ -1,7 +1,77 @@
 {
-  "generatedAt": "2026-11-30T13:20:14.993Z",
+  "generatedAt": "2026-12-01T05:39:24.844Z",
   "windowDays": 21,
   "items": [
+    {
+      "id": "hyu-1027130",
+      "school": "한양대",
+      "title": "[한양에 이런 일이?!] 2026년 5급 공채 기계직 수석 합격, 박도현 동문을 찾아서",
+      "category": "대외협력",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027130",
+      "date": "2026-12-01",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1026499",
+      "school": "한양대",
+      "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
+      "category": "국제",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
+      "date": "2026-12-01",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1027199",
+      "school": "한양대",
+      "title": "[포토뉴스] 한양대, ‘2026 베트남 유학생 동문회 창립식’ 개최",
+      "category": "국제",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027199",
+      "date": "2026-12-01",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1027131",
+      "school": "한양대",
+      "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
+      "category": "대외협력",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
+      "date": "2026-12-01",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323698",
+      "school": "경희대",
+      "title": "[국제교육원(국제)] 2026학년도 겨울학기 공인어학시험 대비 외국어강좌 수강생 모집",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323698&menuNo=200316",
+      "date": "2026-12-01",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323697",
+      "school": "경희대",
+      "title": "[국제교육원(국제)] 2026학년도 겨울학기 1:1 전화·화상영어 프로그램 수강생 모집",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323697&menuNo=200316",
+      "date": "2026-12-01",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-01",
+      "owner": "정주원",
+      "status": "신규"
+    },
     {
       "id": "skku-142483",
       "school": "성균관대",
@@ -23,116 +93,6 @@
       "status": "신규"
     },
     {
-      "id": "skku-142472",
-      "school": "성균관대",
-      "title": "[글로벌 학습경험 확대] WAVE 글로벌공동강의 특강 안내 (강연자: Brian Soebbing)",
-      "category": "국제",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142472&article.offset=0&articleLimit=10",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027130",
-      "school": "한양대",
-      "title": "[한양에 이런 일이?!] 2026년 5급 공채 기계직 수석 합격, 박도현 동문을 찾아서",
-      "category": "대외협력",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027130",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1026499",
-      "school": "한양대",
-      "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1026997",
-      "school": "한양대",
-      "title": "대상 포함 3관왕, 코리아국제현대무용콩쿠르를 제패한 한양대 무용학과",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1026997",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027199",
-      "school": "한양대",
-      "title": "[포토뉴스] 한양대, ‘2026 베트남 유학생 동문회 창립식’ 개최",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027199",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027187",
-      "school": "한양대",
-      "title": "한양대, 베트남 유학생 동문회 창립 …25년 교류 잇는 현지 동문 네트워크 구축",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027187",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027199",
-      "school": "한양대",
-      "title": "[포토뉴스] 한양대, ‘2026 베트남 유학생 동문회 창립식’ 개최",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027199",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027198",
-      "school": "한양대",
-      "title": "[포토뉴스] 한양대-CityUHK, 양교 연구협력 협약식 개최",
-      "category": "대외협력",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027198",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027131",
-      "school": "한양대",
-      "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
-      "category": "대외협력",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
-      "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-11-30",
-      "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323666",
-      "school": "경희대",
-      "title": "[공통] 2026년 대학혁신지원사업 학생참여 수기공모전 개최(~12.06.)",
-      "category": "재정지원",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323666&menuNo=200316",
-      "date": "2026-11-26",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
       "id": "khu-323667",
       "school": "경희대",
       "title": "[공통] 2026 대학혁신지원사업 참여학생 사례영상 경진대회 개최 안내",
@@ -143,22 +103,12 @@
       "status": "신규"
     },
     {
-      "id": "khu-323660",
+      "id": "khu-323666",
       "school": "경희대",
-      "title": "도전! 스타트업 창업이음 특강(온라인 ZOOM 가능)",
-      "category": "산학협력",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323660&menuNo=200316",
-      "date": "2026-11-25",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323083",
-      "school": "경희대",
-      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(11월)",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
-      "date": "2026-11-20",
+      "title": "[공통] 2026년 대학혁신지원사업 학생참여 수기공모전 개최(~12.06.)",
+      "category": "재정지원",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323666&menuNo=200316",
+      "date": "2026-11-26",
       "owner": "이수연",
       "status": "신규"
     },
