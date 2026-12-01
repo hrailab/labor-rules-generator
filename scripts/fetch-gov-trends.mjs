@@ -72,6 +72,20 @@ function isRelevant(item) {
   return RELEVANT_KEYWORDS.some(k => text.includes(k));
 }
 
+// isRelevant()에 안 걸려 "전체 동향"에서는 빠지지만, 기사에 대학이 명시적으로 배제되어 있지
+// 않고 향후 대학도 해당될 수 있는 주제(예: 데이터센터 — 대학·출연연이 직접 구축·참여하는
+// 사례가 실제로 있음)는 "제외된 항목도 보기"에서 일반 무관 항목과 구분해 보여준다. 담당자가
+// 본문까지 읽고 실제 대학 연관 여부를 판단해야 하므로 자동으로 "전체 동향"에 포함시키지는
+// 않고, 눈에 띄게 표시만 해서 수동 확인을 유도한다(isConfirmedOutcome처럼 자동 포함/제외를
+// 확정하는 필터가 아니라, RELEVANT_KEYWORDS보다 느슨한 "검토 후보" 신호).
+const BORDERLINE_KEYWORDS = [
+  '데이터센터',
+];
+function isBorderlineTopic(item) {
+  const text = item.title + ' ' + item.desc;
+  return BORDERLINE_KEYWORDS.some(k => text.includes(k));
+}
+
 // "전체 동향"의 모든 항목에 우선순위를 자동으로 매긴다(담당자가 수기로 값을 넣기 전까지는
 // null로 방치하지 않는다). 두 개의 독립된 신호를 축으로 삼는다:
 //   ① 전략적 중요도 — 제목에 PRIORITY_KEYWORDS(파급력이 큰 사업·정책 유형)가 포함되는가
@@ -432,12 +446,13 @@ async function main() {
   // 넓히는 것이 아니라 이미 수집된 것 중 걸러진 항목의 사유만 투명하게 공개하는 것).
   const excludedByRelevance = collected.filter(t => !isRelevant(t) && inWindow(t.date, today));
   const excludedItems = [
-    ...excludedByRelevance.map(t => ({ dept: t.dept, title: t.title, desc: t.desc, date: t.date, url: t.url, reason: 'relevance' })),
+    ...excludedByRelevance.map(t => ({ dept: t.dept, title: t.title, desc: t.desc, date: t.date, url: t.url, reason: isBorderlineTopic(t) ? 'borderline' : 'relevance' })),
     ...confirmedOutcomes.map(t => ({ dept: t.dept, title: t.title, desc: t.desc, date: t.date, url: t.url, reason: 'confirmed_outcome' })),
   ].sort((a, b) => b.date.localeCompare(a.date));
   if (excludedByRelevance.length) {
-    console.log(`Relevance filter(창 내부): ${excludedByRelevance.length}건이 대학 관련 키워드 미매칭으로 제외됨 (excludedItems로 기록):`);
-    excludedByRelevance.forEach(t => console.log(`  - [${t.dept}] ${t.title}`));
+    const borderlineCount = excludedByRelevance.filter(isBorderlineTopic).length;
+    console.log(`Relevance filter(창 내부): ${excludedByRelevance.length}건이 대학 관련 키워드 미매칭으로 제외됨(이 중 ${borderlineCount}건은 데이터센터 등 검토 후보로 표시, excludedItems로 기록):`);
+    excludedByRelevance.forEach(t => console.log(`  - [${t.dept}]${isBorderlineTopic(t) ? ' (검토 후보)' : ''} ${t.title}`));
   }
 
   // 직전 실행 대비 신규/계속 판정. 마감일·정책 분석(배경/내용/시사점/대응전략) 등 사람 판단이

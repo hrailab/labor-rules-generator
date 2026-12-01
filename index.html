@@ -155,6 +155,11 @@ a.trend-fallback-note:hover{color:var(--ink-3);text-decoration:underline}
 .excluded-card{display:block;background:var(--surface-2);border:1.5px dashed var(--border-2);border-radius:var(--r-md);padding:14px 16px;text-decoration:none;color:inherit;transition:border-color .15s}
 a.excluded-card:hover{border-color:var(--ink-4)}
 .excluded-reason{font-size:10.5px;font-weight:700;color:var(--ink-4);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+/* 대학 명시는 없지만 향후 대학도 해당될 수 있는 주제(데이터센터 등) — 일반 무관 항목과
+   시각적으로 구분해 담당자가 놓치지 않고 수동 확인하도록 강조한다 */
+.excluded-card-borderline{border-style:solid;border-color:var(--orange-raw);background:var(--orange-light)}
+a.excluded-card-borderline:hover{border-color:var(--orange)}
+.excluded-card-borderline .excluded-reason{color:var(--orange)}
 .excluded-name{font-size:13px;font-weight:700;color:var(--ink-2);margin-bottom:4px;line-height:1.4}
 .excluded-desc{font-size:12px;color:var(--ink-3);line-height:1.6;margin-bottom:8px}
 .excluded-foot{font-size:11px;color:var(--ink-4)}
@@ -520,13 +525,16 @@ const MOCK_TRENDS = [
 
 // "전체 동향"에 실리지 않고 걸러진 항목 — scripts/fetch-gov-trends.mjs의 isRelevant()(대학 관련
 // 키워드 미매칭)/isConfirmedOutcome()(이미 결과 확정·사후 보도) 필터가 조용히 제외해온 항목을,
-// "제외된 항목도 보기" 토글로 노출해 담당자가 필터 정확도를 직접 검증할 수 있게 한다. 아래 두 건은
+// "제외된 항목도 보기" 토글로 노출해 담당자가 필터 정확도를 직접 검증할 수 있게 한다. 아래 세 건은
 // 실제로 필터에 걸렸던 사례를 예시로 재현한 것(가루쌀 건은 대학 키워드 자체가 없는 일반 농정 뉴스,
 // '2차 모두의 창업' 건은 fetch-gov-trends.mjs의 isConfirmedOutcome() 검증에 쓰인 실제 운영 데이터
-// 문구를 그대로 사용 — scripts/fetch-gov-trends.mjs의 CONFIRMED_OUTCOME_KEYWORDS 관련 커밋 참고).
+// 문구를 그대로 사용 — scripts/fetch-gov-trends.mjs의 CONFIRMED_OUTCOME_KEYWORDS 관련 커밋 참고.
+// 데이터센터 건은 실제로 담당자가 "대학도 향후 해당될 수 있다"고 판단해 BORDERLINE_KEYWORDS에
+// 추가하게 된 실사례 — reason:'borderline'이 주황색으로 강조 표시되는 것을 확인할 수 있음).
 const MOCK_EXCLUDED_TRENDS = [
   {dept:'농식품부', name:'2027년산 가루쌀 수매 단가 인상 및 신제품 개발 지원 확대', desc:'가루쌀 재배 농가의 소득 안정을 위해 수매 단가를 전년 대비 인상하고, 가루쌀 활용 신제품 개발 지원을 확대한다.', daysAgo:7, url:null, reason:'relevance'},
   {dept:'중기부', name:"'2차 모두의 창업' 9만 2838명 신청…1차보다 3만 명 늘어", desc:'예비창업패키지 2차 접수 결과 총 9만 2838명이 신청해 1차 대비 약 3만 명 늘었다.', daysAgo:8, url:null, reason:'confirmed_outcome'},
+  {dept:'과기정통부', name:'AI 데이터센터 구축 빨라진다…인허가 일괄처리·평가 특례 마련', desc:'AI 데이터센터 구축을 위한 인허가 절차를 일괄처리하고 입지·환경 평가에 특례를 적용하는 방안을 마련했다.', daysAgo:5, url:null, reason:'borderline'},
 ];
 
 let TRENDS = MOCK_TRENDS;
@@ -935,6 +943,7 @@ document.getElementById('trendSearch').addEventListener('input', function(){ sea
 // 걸러진 항목 — 부처·상태 칩/검색어와 무관하게, "제외된 항목도 보기"가 켜져 있는 동안 항상 전체를
 // 보여준다(검토용 감사 로그 성격이라 본문 필터 상호작용에 얽매이지 않는 편이 담당자가 훑어보기 쉬움).
 function excludedReasonLabel(r){
+  if(r === 'borderline') return '검토 권장 · 대학 명시는 없지만 향후 대학도 해당될 수 있는 주제(데이터센터 등)';
   return r === 'relevance'
     ? '1차 필터 제외 · 대학 관련 키워드 없음'
     : '1차 필터 제외 · 이미 결과 확정 또는 이미 벌어진 일의 사후 보도';
@@ -946,10 +955,11 @@ function renderExcluded(){
     el.innerHTML = '<div class="excluded-empty">현재 조회 기간(최근 21일) 내 1차 필터로 제외된 항목이 없습니다.</div>';
     return;
   }
-  el.innerHTML = '<div class="excluded-note">담당자가 필터 기준이 잘못됐다고 판단되면 scripts/fetch-gov-trends.mjs의 RELEVANT_KEYWORDS·CONFIRMED_OUTCOME_KEYWORDS 조정을 요청해 주세요.</div>'
+  el.innerHTML = '<div class="excluded-note">담당자가 필터 기준이 잘못됐다고 판단되면 scripts/fetch-gov-trends.mjs의 RELEVANT_KEYWORDS·CONFIRMED_OUTCOME_KEYWORDS 조정을 요청해 주세요. "검토 권장" 표시 항목(데이터센터 등)은 본문에 대학 언급이 없어도 향후 대학이 해당될 수 있어 담당자 확인이 필요합니다.</div>'
     + list.map(t=>{
       const tag = t.url ? 'a' : 'div';
-      const attrs = t.url ? ' href="'+t.url+'" target="_blank" rel="noopener" class="excluded-card"' : ' class="excluded-card"';
+      const cardClass = t.reason === 'borderline' ? 'excluded-card excluded-card-borderline' : 'excluded-card';
+      const attrs = t.url ? ' href="'+t.url+'" target="_blank" rel="noopener" class="'+cardClass+'"' : ' class="'+cardClass+'"';
       return '<'+tag+attrs+'>'
         +'<div class="excluded-reason">'+excludedReasonLabel(t.reason)+'</div>'
         +'<div class="excluded-name">'+escapeHtml(t.name)+(t.url?' <span class="ext-arrow">↗</span>':'')+'</div>'
