@@ -1,14 +1,34 @@
 {
-  "generatedAt": "2026-12-01T05:39:24.844Z",
+  "generatedAt": "2026-12-02T13:01:15.179Z",
   "windowDays": 21,
   "items": [
+    {
+      "id": "skku-142570",
+      "school": "성균관대",
+      "title": "2026년도 하반기 2차 창업보육센터 신규 입주기업 모집(~12/17)",
+      "category": "산학협력",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142570&article.offset=0&articleLimit=10",
+      "date": "2026-12-02",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "skku-142571",
+      "school": "성균관대",
+      "title": "2026년 MG희망나눔 사회연대경제조직 육성지원사업 청년 금융교육 참여자 모집 안내",
+      "category": "재정지원",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142571&article.offset=0&articleLimit=10",
+      "date": "2026-12-02",
+      "owner": "서원석",
+      "status": "신규"
+    },
     {
       "id": "hyu-1027130",
       "school": "한양대",
       "title": "[한양에 이런 일이?!] 2026년 5급 공채 기계직 수석 합격, 박도현 동문을 찾아서",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027130",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,7 +38,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +48,7 @@
       "title": "[포토뉴스] 한양대, ‘2026 베트남 유학생 동문회 창립식’ 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027199",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,8 +58,18 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-02",
+      "owner": "정주원",
       "status": "신규"
     },
     {
@@ -60,16 +90,6 @@
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323697&menuNo=200316",
       "date": "2026-12-01",
       "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
-      "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-01",
-      "owner": "정주원",
       "status": "신규"
     },
     {
