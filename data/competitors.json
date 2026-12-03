@@ -1,24 +1,14 @@
 {
-  "generatedAt": "2026-12-02T13:01:15.179Z",
+  "generatedAt": "2026-12-03T17:08:55.846Z",
   "windowDays": 21,
   "items": [
     {
-      "id": "skku-142570",
+      "id": "skku-142460",
       "school": "성균관대",
-      "title": "2026년도 하반기 2차 창업보육센터 신규 입주기업 모집(~12/17)",
-      "category": "산학협력",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142570&article.offset=0&articleLimit=10",
-      "date": "2026-12-02",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "skku-142571",
-      "school": "성균관대",
-      "title": "2026년 MG희망나눔 사회연대경제조직 육성지원사업 청년 금융교육 참여자 모집 안내",
-      "category": "재정지원",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142571&article.offset=0&articleLimit=10",
-      "date": "2026-12-02",
+      "title": "[재공지] (마감) [발전협력팀]2026학년도 수원지역동문회 장학생 선발 안내(~12/3)",
+      "category": "대외협력",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142460&article.offset=0&articleLimit=10",
+      "date": "2026-12-03",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +18,7 @@
       "title": "[한양에 이런 일이?!] 2026년 5급 공채 기계직 수석 합격, 박도현 동문을 찾아서",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027130",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,7 +28,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "owner": "서원석",
       "status": "신규"
     },
@@ -48,7 +38,7 @@
       "title": "[포토뉴스] 한양대, ‘2026 베트남 유학생 동문회 창립식’ 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027199",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "owner": "서원석",
       "status": "신규"
     },
@@ -58,8 +48,18 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "dgu-26767211",
+      "school": "동국대",
+      "title": "토플 X 교환학생 할인 및 12월 응시 항공료 지원 이벤트",
+      "category": "국제",
+      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767211",
+      "date": "2026-12-03",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -68,8 +68,18 @@
       "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
       "category": "국제",
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "skku-142570",
+      "school": "성균관대",
+      "title": "2026년도 하반기 2차 창업보육센터 신규 입주기업 모집(~12/17)",
+      "category": "산학협력",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142570&article.offset=0&articleLimit=10",
+      "date": "2026-12-02",
+      "owner": "서원석",
       "status": "신규"
     },
     {
@@ -103,16 +113,6 @@
       "status": "신규"
     },
     {
-      "id": "skku-142201",
-      "school": "성균관대",
-      "title": "&lt;&lt;&lt; 2026 인공지능혁신융합대학사업단 산학협력 학생 성과 공유 행사 참여 학생 모집 &gt;&gt;&gt;",
-      "category": "산학협력",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142201&article.offset=0&articleLimit=10",
-      "date": "2026-11-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
       "id": "khu-323667",
       "school": "경희대",
       "title": "[공통] 2026 대학혁신지원사업 참여학생 사례영상 경진대회 개최 안내",
@@ -120,26 +120,6 @@
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323667&menuNo=200316",
       "date": "2026-11-26",
       "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323666",
-      "school": "경희대",
-      "title": "[공통] 2026년 대학혁신지원사업 학생참여 수기공모전 개최(~12.06.)",
-      "category": "재정지원",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323666&menuNo=200316",
-      "date": "2026-11-26",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "cau-51314",
-      "school": "중앙대",
-      "title": "[2차 원서접수]2027학년도 전반기 2차(3월 입학) 학부 순수 외국인전형 원서접수",
-      "category": "국제",
-      "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51314",
-      "date": "2026-11-12",
-      "owner": "정주원",
       "status": "신규"
     }
   ]
