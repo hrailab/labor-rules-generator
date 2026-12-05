@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:28:43.236Z",
+  "generatedAt": "2026-12-05T22:08:19.827Z",
   "windowDays": 21,
   "items": [
     {
@@ -125,29 +125,6 @@
       "desc": "",
       "date": "2026-11-27",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976671&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "이수연",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
-      "id": "A00033-148976498",
-      "dept": "과기정통부",
-      "category": "정책예고",
-      "title": "국가R&D 특허, 출원부터 성과 등록까지 정보 입력 자동으로",
-      "desc": "",
-      "date": "2026-11-25",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976498&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "owner": "이수연",
       "status": "신규",
       "priority": "낮음",
@@ -418,6 +395,14 @@
       "date": "2026-11-30",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976788&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "동해에 1.2GW AI 데이터센터 첫 삽…2029년 가동 목표",
+      "desc": "",
+      "date": "2026-11-29",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976705&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "borderline"
     },
     {
       "dept": "기획예산처",
