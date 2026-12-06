@@ -1,7 +1,53 @@
 {
-  "generatedAt": "2026-12-06T11:21:24.927Z",
+  "generatedAt": "2026-12-06T22:14:18.446Z",
   "windowDays": 21,
   "items": [
+    {
+      "id": "A00002-156792435",
+      "dept": "교육부",
+      "category": "정책예고",
+      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+      "desc": "",
+      "date": "2026-12-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792435&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "정주원",
+      "status": "신규",
+      "priority": "낮음",
+      "due": null,
+      "deadline": null,
+      "bg": null,
+      "body": null,
+      "eligibility": null,
+      "budget": null,
+      "period": null,
+      "implication": null,
+      "strategy": null,
+      "aiGenerated": false,
+      "actionable": false
+    },
+    {
+      "id": "A00002-156792436",
+      "dept": "교육부",
+      "category": "정책예고",
+      "title": "&quot;학생 마음건강, 예방부터 위기 지원까지&quot; 「2026년 학생 마음건강 사업 성과공유회」 개최",
+      "desc": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
+      "date": "2026-12-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792436&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "정주원",
+      "status": "신규",
+      "priority": "낮음",
+      "due": null,
+      "deadline": null,
+      "bg": null,
+      "body": null,
+      "eligibility": null,
+      "budget": null,
+      "period": null,
+      "implication": null,
+      "strategy": null,
+      "aiGenerated": false,
+      "actionable": false
+    },
     {
       "id": "A00002-156792347",
       "dept": "교육부",
@@ -189,6 +235,14 @@
   ],
   "excludedItems": [
     {
+      "dept": "농식품부",
+      "title": "농식품부, 겨울철 호우&middot;우박 등 피해 및 대비상황 긴급점검 추진",
+      "desc": "농림축산식품부 ( 장관 송미령 , 이하 농식품부 ) 강동윤 농촌소득에너지정 책관은 12 월 6 일 ( 일 ) 오후 4 시 농업재해대책상황실에서 호우 및 우박 피해 대비 긴급 점검회의를 개최하였다 . 어제 (12.5) 부터 내린 호우와 우박으로 인해 전남 &middo...",
+      "date": "2026-12-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792445&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
       "dept": "기획예산처",
       "title": "(보도설명) 청년문화예술패스는 청년의 문화향유 기회 확대와 문화산업의 성장기반 확충을 위한 사업입니다.",
       "desc": "",
@@ -210,14 +264,6 @@
       "desc": "",
       "date": "2026-12-04",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977174&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "국립특수교육원-네이버 커넥트재단, '모두를 위한 인공지능' 특수교육 발표회(세미나) 개최",
-      "desc": "",
-      "date": "2026-12-04",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792289&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -294,14 +340,6 @@
     },
     {
       "dept": "교육부",
-      "title": "아시아태평양 교육협력으로미래인재 양성의 새로운 길 모색",
-      "desc": "",
-      "date": "2026-12-03",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792147&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
       "title": "[설명자료] 교육부는 학교가 안전한 배움터가 될 수 있도록 모든 역량을 집중해 나가겠습니다",
       "desc": "",
       "date": "2026-12-03",
@@ -330,14 +368,6 @@
       "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 4일(금) 서울역 인근 스페이스쉐어에서 규제자유특구 참여기업의 민간 투자유치를 지원하기 위한 「2026년 규제자유특구 IR-DAY」를 개최한다고 밝혔다. &lt; 2026 규제자유특구 IR-DAY 개요 &gt; ￭ 일시/장소 : '26.12.4(금)...",
       "date": "2026-12-03",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792235&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "2027년 농어촌 기본소득 시범사업 신규 참여지역으로 19개 군 선정",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 '27 년도 농어촌 기본소득 시범사업 ( 이하 ' 시범사업 ') 공모를 통해 19 개 군 * 을 신규 참여지역으로 선정 했다고 밝혔다 . 이에 따라 '27 년부터 시범사업 참여지역은 기존 17 ...",
-      "date": "2026-12-03",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792215&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
