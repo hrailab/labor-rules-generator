@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-12-06T22:19:31.053Z",
+  "generatedAt": "2026-12-07T13:02:10.060Z",
   "windowDays": 21,
   "items": [
     {
-      "id": "hyu-1027130",
+      "id": "hyu-1027175",
       "school": "한양대",
-      "title": "[한양에 이런 일이?!] 2026년 5급 공채 기계직 수석 합격, 박도현 동문을 찾아서",
-      "category": "대외협력",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027130",
-      "date": "2026-12-06",
+      "title": "2년 만에 세계 정상으로… 한양대 연구팀, 국제 AI 반도체 경진대회 1등상 쾌거",
+      "category": "국제",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027175",
+      "date": "2026-12-07",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1027256",
+      "school": "한양대",
+      "title": "한양대 최용석 교수팀, 세계 최고 수준 영상 이해 AI 개발 …메타·구글·알리바바 등 글로벌 빅테크 모델 앞서",
+      "category": "국제",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027256",
+      "date": "2026-12-07",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,7 +28,17 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1027284",
+      "school": "한양대",
+      "title": "한양대 Beyond-G 글로벌 혁신센터, 목에 두르는 AI 센서 개발 …성대 활동 95.9% 정확도로 구분",
+      "category": "국제",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027284",
+      "date": "2026-12-07",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,17 +48,7 @@
       "title": "파이썬으로 직접 분석 프로그램 개발… 한양대 학생 참여 연합팀 국제대회 3위",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027261",
-      "date": "2026-12-06",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027269",
-      "school": "한양대",
-      "title": "한양대 실험실창업탐색팀, '청년 딥테크 창업 경진대회' IR·전시 부문 동반 수상",
-      "category": "산학협력",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027269",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "owner": "서원석",
       "status": "신규"
     },
@@ -48,7 +58,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "owner": "서원석",
       "status": "신규"
     },
@@ -58,28 +68,18 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "owner": "서원석",
       "status": "신규"
     },
     {
-      "id": "hyu-1027266",
-      "school": "한양대",
-      "title": "[전자신문] 김연규 국제대학원장, 기후테크 B2G 행사 축사 참여",
+      "id": "khu-323083",
+      "school": "경희대",
+      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12월)",
       "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027266",
-      "date": "2026-12-06",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027262",
-      "school": "한양대",
-      "title": "[조선일보] 전영수 교수, 글로벌 인구 절벽 관련 칼럼 기고",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027262",
-      "date": "2026-12-06",
-      "owner": "서원석",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
+      "date": "2026-12-07",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -88,7 +88,7 @@
       "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
       "category": "국제",
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "owner": "정주원",
       "status": "신규"
     },
@@ -118,16 +118,6 @@
       "title": "[국제교육원(국제)] 2026학년도 겨울학기 공인어학시험 대비 외국어강좌 수강생 모집",
       "category": "국제",
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323698&menuNo=200316",
-      "date": "2026-12-01",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323697",
-      "school": "경희대",
-      "title": "[국제교육원(국제)] 2026학년도 겨울학기 1:1 전화·화상영어 프로그램 수강생 모집",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323697&menuNo=200316",
       "date": "2026-12-01",
       "owner": "이수연",
       "status": "신규"
