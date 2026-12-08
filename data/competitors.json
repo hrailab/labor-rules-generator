@@ -1,14 +1,34 @@
 {
-  "generatedAt": "2026-12-07T13:02:10.060Z",
+  "generatedAt": "2026-12-08T04:11:59.933Z",
   "windowDays": 21,
   "items": [
+    {
+      "id": "skku-140482",
+      "school": "성균관대",
+      "title": "[인공지능혁신융합대학사업] 2026학년도 인공지능혁신융합대학사업 겨울 계절학기 학점교류 수강 안내 (상시 업데이트)",
+      "category": "국제",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482&article.offset=0&articleLimit=10",
+      "date": "2026-12-08",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "skku-142700",
+      "school": "성균관대",
+      "title": "WAVE 글로벌 공동강의 특강 안내 ( University of Banja Luka, Saša Zeljković 2회차 특강)",
+      "category": "국제",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142700&article.offset=0&articleLimit=10",
+      "date": "2026-12-08",
+      "owner": "서원석",
+      "status": "신규"
+    },
     {
       "id": "hyu-1027175",
       "school": "한양대",
       "title": "2년 만에 세계 정상으로… 한양대 연구팀, 국제 AI 반도체 경진대회 1등상 쾌거",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027175",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,7 +38,7 @@
       "title": "한양대 최용석 교수팀, 세계 최고 수준 영상 이해 AI 개발 …메타·구글·알리바바 등 글로벌 빅테크 모델 앞서",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027256",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +48,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,17 +58,7 @@
       "title": "한양대 Beyond-G 글로벌 혁신센터, 목에 두르는 AI 센서 개발 …성대 활동 95.9% 정확도로 구분",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027284",
-      "date": "2026-12-07",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027261",
-      "school": "한양대",
-      "title": "파이썬으로 직접 분석 프로그램 개발… 한양대 학생 참여 연합팀 국제대회 3위",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027261",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "owner": "서원석",
       "status": "신규"
     },
@@ -58,7 +68,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "owner": "서원석",
       "status": "신규"
     },
@@ -68,8 +78,28 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "dgu-26767242",
+      "school": "동국대",
+      "title": "2026 동계 대만 국립동화대 단기 프로그램 참가자 추가 선발",
+      "category": "국제",
+      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767242",
+      "date": "2026-12-08",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-08",
+      "owner": "정주원",
       "status": "신규"
     },
     {
@@ -80,16 +110,6 @@
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
       "date": "2026-12-07",
       "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
-      "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-07",
-      "owner": "정주원",
       "status": "신규"
     },
     {
