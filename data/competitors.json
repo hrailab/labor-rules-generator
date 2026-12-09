@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:14:45.241Z",
+  "generatedAt": "2026-12-09T16:20:30.392Z",
   "windowDays": 21,
   "items": [
     {
@@ -18,6 +18,16 @@
       "title": "[인공지능혁신융합대학사업] 2026학년도 인공지능혁신융합대학사업 겨울 계절학기 학점교류 수강 안내 (상시 업데이트)",
       "category": "국제",
       "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482&article.offset=0&articleLimit=10",
+      "date": "2026-12-09",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "skku-142595",
+      "school": "성균관대",
+      "title": "2026학년도 국제동계학기(WISE) 본교생 수강신청 추가 안내",
+      "category": "국제",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142595&article.offset=0&articleLimit=10",
       "date": "2026-12-09",
       "owner": "서원석",
       "status": "신규"
@@ -53,11 +63,11 @@
       "status": "신규"
     },
     {
-      "id": "hyu-1027284",
+      "id": "hyu-1027326",
       "school": "한양대",
-      "title": "한양대 Beyond-G 글로벌 혁신센터, 목에 두르는 AI 센서 개발 …성대 활동 95.9% 정확도로 구분",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027284",
+      "title": "한양대, ‘2026 대한민국 창업우수대학 시상식’서 일반대학 부문 종합대상 수상",
+      "category": "산학협력",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027326",
       "date": "2026-12-09",
       "owner": "서원석",
       "status": "신규"
@@ -90,16 +100,6 @@
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
       "date": "2026-12-09",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "skku-142702",
-      "school": "성균관대",
-      "title": "[성균관대 창업지원단] 2027년 종로청년창업센터 입주경진대회 공고 (2026. 12. 22.(화) 16:00까지)",
-      "category": "산학협력",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142702&article.offset=0&articleLimit=10",
-      "date": "2026-12-08",
-      "owner": "서원석",
       "status": "신규"
     },
     {
