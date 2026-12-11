@@ -1,7 +1,53 @@
 {
-  "generatedAt": "2026-12-10T17:40:59.420Z",
+  "generatedAt": "2026-12-11T18:58:51.057Z",
   "windowDays": 21,
   "items": [
+    {
+      "id": "A00033-156793306",
+      "dept": "과기정통부",
+      "category": "정책예고",
+      "title": "인공지능으로 과학문제 풀고 연구동료 만든다… 「AI Co-Scientist Challenge Korea 2027」 경진대회 개최",
+      "desc": "- 인공지능 활용한 6 개 분야 과학문제 해결 및 과학연구용 인공지능 대리인 개발 경진 - - 슈퍼컴 6 호기 &middot; 독파모 3 사 모델 활용 지원 , 우수팀 후속 과제 ( 연구개발 ) 연계 지원 -",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793306&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "이수연",
+      "status": "신규",
+      "priority": "낮음",
+      "due": null,
+      "deadline": null,
+      "bg": null,
+      "body": null,
+      "eligibility": null,
+      "budget": null,
+      "period": null,
+      "implication": null,
+      "strategy": null,
+      "aiGenerated": false,
+      "actionable": false
+    },
+    {
+      "id": "A00032-156793369",
+      "dept": "중기부",
+      "category": "정책예고",
+      "title": "사회연대경제기업, 세계 무대로 성장의 길 넓힌다!",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 중소벤처기업연구원(원장 조주현), 전국 사회연대경제 지방정부협의회(회장 김보라 안성시장)와 함께 12월 11일(금) 서울 코엑스에서 '사회연대경제 글로벌 커넥트'를 개최했다고 밝혔다. 동 행사는 글로벌 스타트업 행사인 컴업(COMEUP)과 연계 개최되며, 글...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793369&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "서원석",
+      "status": "신규",
+      "priority": "낮음",
+      "due": null,
+      "deadline": null,
+      "bg": null,
+      "body": null,
+      "eligibility": null,
+      "budget": null,
+      "period": null,
+      "implication": null,
+      "strategy": null,
+      "aiGenerated": false,
+      "actionable": false
+    },
     {
       "id": "A00002-148977701",
       "dept": "교육부",
@@ -72,52 +118,6 @@
       "actionable": true
     },
     {
-      "id": "A00032-156793156",
-      "dept": "중기부",
-      "category": "정책예고",
-      "title": "APEC 스타트업부터 해외 한인 창업가까지… 컴업으로 이어지는 글로벌 창업 생태계",
-      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 10일(목) 서울 코엑스에서 열리는 '컴업 2026' 둘째 날, APEC 역내 스타트업과 국내외 대기업, 해외 한인 창업가와 국내 스타트업 등을 잇는 글로벌 창업 생태계 행사를 잇따라 개최한다. &lt; 글로벌 창업 생태계 행사 개요 &gt; (일시...",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793156&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "서원석",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
-      "id": "A00032-156793117",
-      "dept": "중기부",
-      "category": "정책예고",
-      "title": "도전과 성장이 일상이 되는 국가창업시대, 「국가창업시대Plus 추진전략」 발표",
-      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 9일(수) 서울 코엑스에서 한성숙 국무총리 주재로 열린 「제1회 국가창업시대 전략위원회」에서 관계부처 합동으로 「국가창업시대 플러스(Plus) 추진전략」을 발표했다. 이번 전략은 올해 초 국가창업시대 선언 이후 확산된 창업 열기를 일시적인 붐에 그치지...",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793117&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "서원석",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
       "id": "A00002-148976308",
       "dept": "교육부",
       "category": "정책예고",
@@ -144,6 +144,94 @@
   "excludedItems": [
     {
       "dept": "기획예산처",
+      "title": "사회적 리더들의 미래 이야기, 미래를 그리는 대담",
+      "desc": "기획예산처는 12월 11일(금) 더 숲 아카데미 하우스(서울 성북구) '대화의 집'에서 '미래를 그리는 대담'을 개최하였습니다. 자세한 내용은 첨부자료를 참고해주시기 바랍니다.",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793438&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "기획예산처",
+      "title": "제11차 확대간부회의 개최",
+      "desc": "기획예산처는 '26.12.11.(금) 오전 9시 30분 정부세종청사 5-1동 4층 대회의실에서 박홍근 장관 주재로 제11차 확대간부회의를 개최하였습니다. 자세한 내용은 첨부자료를 참고해주시기 바랍니다.",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793329&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "'전국민 AI 페스티벌' 개막…500만 명 'AI 경진대회' 결실",
+      "desc": "",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977806&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "과기정통부, 알뜰폰 업계 정보보호 민관 합동 긴급 점검 회의 개최",
+      "desc": "- 최근 침해사고 피해 현황 점검 및 보안 취약점 &#xFF65; 긴급조치 사항 공유 - - 연내 업계 자체 점검 및 한국인터넷진흥원 모의해킹 등 민관 합동점검 실시 - - 보안 인력 &#xFF65; 투자 현황 점검 및 필요시 개선 방안 마련 -",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793407&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "2026년, 500만이 참여한 &#xFF62;전 국민 인공지능 경진대회&#xFF63; &#xFF62;전 국민 인공지능 축제&#xFF63;로 대미를 장식하다",
+      "desc": "- 과기정통부 , 12 월 11 일 ( 금 )~13 일 ( 일 ) &#xFF62; 전 국민 인공지능 축제 &#xFF63; 개최 - - 60 여 개 대회 500 만 명 참여 결실 공유 … 2027 년 ' 더 넓게 &middot; 더 깊게 &middot;...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793325&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "중기부",
+      "title": "중기부&middot;산업부, 현대차그룹과 함께 8.5조원 규모 미래차 전환&middot;협력사 상생협력 추진",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)와 산업통상부(장관 김정관, 이하 산업부)는 12월 11일(금) 현대자동차그룹 본사에서 현대차그룹과 함께 「미래차 전환 산업 생태계 상생협력 방안」을 발표하고, 현대차그룹 및 자동차 유관기관 간 업무협약을 체결한다고 밝혔다 이번 행사는 정부와 대기업이 협력해 자...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793408&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "중기부",
+      "title": "중기부, 규제영향평가로 중소기업 규제비용 연간 약 680억 원 절감",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 올해 1월부터 11월까지 각 부처가 신설&middot;강화하는 규제 918건에 대해 중소기업 규제영향평가를 실시한 결과, 59건의 개선의견을 제출하여 이 중 43건이 반영되었다고 밝혔다. &lt; 중소기업 규제영향평가 개요 &gt; &middot; 내용 :...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793370&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "농림축산식품부, 2027년 공동영농 확산지원 사업대상자 공모",
+      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 2026 년 12 월 11 일부터 2027 년 공동영농 확산지원 사업대상자 공모를 시작한다 . * 공고기간 : 2026. 12. 11.( 금 ) ~ 2027. 1. 4.( 월 ) 접수 ( 지방정부...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793431&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "농촌 일손 부족 문제, 현장에서 답을 찾다!",
+      "desc": "농림축산식품부 ( 이하 , ' 농식품부 ') 는 12 월 11 일 정부세종컨벤션센터에서 「 2026 년 농촌인력중개센터 및 도농인력이음 우수사례 발표회 」 를 개최했고 , 우수사례 총 13 개소를 선정하고 시상했다고 밝혔다 . 올해로 세 번째를 맞이하는 이번 행사에서...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793430&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "기본소득으로 되살아난 농어촌 활력, '농어촌 기본소득 성과 공유' 워크숍 개최",
+      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 12 월 10 일 ( 목 ) 부터 11 일 ( 금 ) 까지 이틀간 지방정부 담당자 50 여 명이 참석하는 농어촌 기본소득 시범사업 ( 이하 ' 기본소득 ') 성과 공유 워크숍을 개최하였다 ...",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793392&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "중기부",
+      "title": "'모두의 창업' 로컬트랙 우수 창업가 13명 선정…대상 상금 1억 원",
+      "desc": "",
+      "date": "2026-12-11",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977800&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "confirmed_outcome"
+    },
+    {
+      "dept": "기획예산처",
       "title": "[보도참고] 「월간 재정동향」 2026년 12월호 발간",
       "desc": "ㅁ 기획예산처는 「월간 재정동향 」 '26년 12월호를 발간하여 '26.10월말 기준 재정운용을 발표하였음. ※ 자세한 사항 및 관련 문의처는 붙임을 참고하시기 바랍니다.",
       "date": "2026-12-10",
@@ -168,30 +256,6 @@
     },
     {
       "dept": "과기정통부",
-      "title": "과기정통부, LG 계열사* 대상 침해사고 조사 착수 * LG CNS, LG에너지솔루션, LG전자",
-      "desc": "과기정통부, LG 계열사* 대상 침해사고 조사 착수 * LG CNS, LG에너지솔루션, LG전자 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793276&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "배경훈 부총리, 출연연구기관장들과 소통의 시간 가져",
-      "desc": "배경훈 부총리, 출연연구기관장들과 소통의 시간 가져 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793236&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "[과학과 자연의 만남] 국립과천과학관-삼양라운드힐㈜ 업무협약 체결",
-      "desc": "- 2027 년 ' 붉은 양의 해 ' 및 과학기술처 출범 60 주년 앞두고 민간기업과의 협력을 통한 과학문화 확산 - - 12 월 10 일 업무협약 체결 , 2027 년 1 월 17 일까지 대관령 양 특별 전시 &middot; 체험 프로그램 마련 -",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793213&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
       "title": "[보도 설명] 정부가 2031년으로 예정된 양자 내성 암호 전환 시점을 1년 앞당기기 위한 협의에 본격 착수했다는 내용은 사실이 아닙니다.",
       "desc": "",
       "date": "2026-12-10",
@@ -204,46 +268,6 @@
       "desc": "",
       "date": "2026-12-10",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977682&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "중기부",
-      "title": "한눈에 보는 2027년 중소기업 수출지원사업 - 총 8,053억원 규모...전년 대비 1,114억원 증액 -",
-      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 11일(금) '26년 대비 1,114억원이 증가한 총 8,053억원 규모의 「2027년도 중소기업 수출지원사업」을 통합 공고한다고 밝혔다. 중기부는 '26년의 중소기업 수출 호조세를 이어가기 위해 다양한 혁신 주체가 수출에 도전할 수 있도록 진입 장벽을 낮추...",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793157&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "'통합물관리 시대, 농업용수 역할 재조명' 제23회 농어촌물포럼 개최",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 12 월 10 일 ( 목 ) 충북 청주시 오송 H 호텔에서 「 제 23 회 농어촌물포럼 」 을 개최했다 . 농어촌물포럼은 2018 년 「 물관리기본법 」 제정에 맞춰 통합물관리 및 농업...",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793220&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "경기 안성 방역지역 내 돼지농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
-      "desc": "구제역 중앙사고수습본부 ( 본부장 송미령 농림축산식품부장관 , 이하 ' 중수본 ') 는 1 2 월 10 일 ( 목 ) 경기 안성 소재 돼지농장 2 호 ( 동일 소유자 ) 에 대한 예찰검사에서 구제역이 추가 확인됨 에 따라 , 농림축산식품부 김정욱 식량정책...",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793145&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "농식품부, '27년도 푸드테크 연구지원센터 신규 구축 사업대상지 발표",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 '27 년도 푸드테크 연구 지원센터 구축 사업대상지로 삼차원식품프린팅 분야에 전북 전주시 , 친환경 포장 분야에 경남 하동군을 선정했다고 밝혔다 . 이번에 선정된 지자체는 3 년간의 사업 기간을 거쳐 '29 ...",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793104&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "confirmed_outcome"
-    },
-    {
-      "dept": "기획예산처",
-      "title": "범정부 성과공유형 재정전환 추진 TF 개최",
-      "desc": "기획예산처는 12.9(수), 「범정부 성과공유형 재정전환 추진 TF」를 개최하였습니다. 자세한 내용은 첨부를 참고하시기 바랍니다.",
-      "date": "2026-12-09",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792995&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -276,14 +300,6 @@
       "desc": "",
       "date": "2026-12-09",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977601&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "기획예산처",
-      "title": "2027년도 예산배정계획 확정",
-      "desc": "정부는 「2027년도 예산배정계획」을 12.8일(화) 국무회의에서 확정하였습니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
-      "date": "2026-12-08",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792743&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -349,14 +365,6 @@
       "date": "2026-12-07",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977411&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
-    },
-    {
-      "dept": "중기부",
-      "title": "'모두의 창업' 결선 100명 확정…청년층 61%·비수도권 71% 선정",
-      "desc": "",
-      "date": "2026-12-07",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977379&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "confirmed_outcome"
     },
     {
       "dept": "과기정통부",
@@ -437,14 +445,6 @@
       "date": "2026-12-02",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976966&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "동해에 1.2GW AI 데이터센터 첫 삽…2029년 가동 목표",
-      "desc": "",
-      "date": "2026-11-29",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976705&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "borderline"
     },
     {
       "dept": "교육부",
