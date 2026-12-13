@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T17:42:10.212Z",
+  "generatedAt": "2026-12-13T16:59:26.052Z",
   "windowDays": 21,
   "items": [
     {
-      "id": "A00033-156793306",
+      "id": "A00033-156793305",
       "dept": "과기정통부",
       "category": "정책예고",
-      "title": "인공지능으로 과학문제 풀고 연구동료 만든다… 「AI Co-Scientist Challenge Korea 2027」 경진대회 개최",
-      "desc": "- 인공지능 활용한 6 개 분야 과학문제 해결 및 과학연구용 인공지능 대리인 개발 경진 - - 슈퍼컴 6 호기 &middot; 독파모 3 사 모델 활용 지원 , 우수팀 후속 과제 ( 연구개발 ) 연계 지원 -",
+      "title": "&quot;7대 미래 전략기술 사업의 돌파구가 될 극한 소재&quot; 『극한 소재 실증연구 시설』 본격 착공",
+      "desc": "- 우주항공 , 에너지 &middot; 국방 등에 쓰이는 전략 소재의 시험검증 기반 시설 구축 , '29 년 완공 목표 - - 산학연이 함께 쓰는 개방형 연구시설로 운영하여 미래 전략기술 경쟁력 뒷받침 -",
       "date": "2026-12-11",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793306&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793305&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "owner": "이수연",
       "status": "신규",
       "priority": "낮음",
@@ -116,32 +116,17 @@
       "strategy": null,
       "aiGenerated": false,
       "actionable": true
-    },
-    {
-      "id": "A00002-148976308",
-      "dept": "교육부",
-      "category": "정책예고",
-      "title": "'대입 허위 원서접수 신고센터' 내년 2월 28일까지 운영",
-      "desc": "",
-      "date": "2026-11-23",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976308&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "정주원",
-      "status": "신규",
-      "priority": "중간",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": true
     }
   ],
   "excludedItems": [
+    {
+      "dept": "교육부",
+      "title": "데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가?",
+      "desc": "&lt;데이터로 읽는 우리 교육&gt; 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가",
+      "date": "2026-12-13",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793469&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
     {
       "dept": "기획예산처",
       "title": "사회적 리더들의 미래 이야기, 미래를 그리는 대담",
@@ -244,14 +229,6 @@
       "desc": "",
       "date": "2026-12-10",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793238&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "인공지능&middot;융합교육의 결실을 나눈다",
-      "desc": "",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793134&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
