@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:56:30.500Z",
+  "generatedAt": "2026-12-16T22:29:13.602Z",
   "windowDays": 21,
   "items": [
     {
@@ -498,14 +498,6 @@
       "desc": "",
       "date": "2026-12-02",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976966&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "[설명자료] 교육부는 수행평가 시 인공지능(AI) 사용 지침을 안내한 바 있으며, 올바른 인공지능(AI) 활용 교육을 지원하고 있습니다",
-      "desc": "",
-      "date": "2026-11-26",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976558&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     }
   ]
