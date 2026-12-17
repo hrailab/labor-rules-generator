@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T22:34:14.474Z",
+  "generatedAt": "2026-12-17T09:34:10.549Z",
   "windowDays": 21,
   "items": [
     {
-      "id": "skku-142902",
+      "id": "skku-142932",
       "school": "성균관대",
-      "title": "2027년 상반기 KOTRA 해외무역관 현장실습학기제 학생 모집 안내",
+      "title": "2027학년도 2학기 해외파견 교환학생 선발 안내(~01/07(목) 23:59)",
       "category": "국제",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902&article.offset=0&articleLimit=10",
-      "date": "2026-12-16",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932&article.offset=0&articleLimit=10",
+      "date": "2026-12-17",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,17 +18,7 @@
       "title": "2년 만에 세계 정상으로… 한양대 연구팀, 국제 AI 반도체 경진대회 1등상 쾌거",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027175",
-      "date": "2026-12-16",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027256",
-      "school": "한양대",
-      "title": "한양대 최용석 교수팀, 세계 최고 수준 영상 이해 AI 개발 …메타·구글·알리바바 등 글로벌 빅테크 모델 앞서",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027256",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,7 +28,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "owner": "서원석",
       "status": "신규"
     },
@@ -48,7 +38,7 @@
       "title": "한양대 글로벌사회혁신단, 홍콩폴리텍 주최 서비스러닝 국제 심포지엄에 한국 대표로 참가",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027354",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "owner": "서원석",
       "status": "신규"
     },
@@ -58,7 +48,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "owner": "서원석",
       "status": "신규"
     },
@@ -68,18 +58,48 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "owner": "서원석",
       "status": "신규"
     },
     {
-      "id": "khu-323841",
+      "id": "khu-323845",
       "school": "경희대",
-      "title": "[국제교육원(서울)] 2026-6차 무료 영어회화 샘플강의",
+      "title": "[국제캠퍼스 근무] 2027학년도 1학기 연구처 연구진흥팀 연구조원 모집 공고",
       "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323841&menuNo=200316",
-      "date": "2026-12-16",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323845&menuNo=200316",
+      "date": "2026-12-17",
       "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "cau-51378",
+      "school": "중앙대",
+      "title": "[합격자 발표] 2027학년도 전반기 2차 (3월 입학) 학부 순수외국인전형 합격자 발표 예정 안내",
+      "category": "국제",
+      "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51378",
+      "date": "2026-12-17",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-17",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "skku-142902",
+      "school": "성균관대",
+      "title": "2027년 상반기 KOTRA 해외무역관 현장실습학기제 학생 모집 안내",
+      "category": "국제",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902&article.offset=0&articleLimit=10",
+      "date": "2026-12-16",
+      "owner": "서원석",
       "status": "신규"
     },
     {
@@ -93,13 +113,13 @@
       "status": "신규"
     },
     {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "id": "khu-323841",
+      "school": "경희대",
+      "title": "[국제교육원(서울)] 2026-6차 무료 영어회화 샘플강의",
       "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323841&menuNo=200316",
       "date": "2026-12-16",
-      "owner": "정주원",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -109,16 +129,6 @@
       "category": "국제",
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
       "date": "2026-12-15",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323764",
-      "school": "경희대",
-      "title": "[국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323764&menuNo=200316",
-      "date": "2026-12-14",
       "owner": "이수연",
       "status": "신규"
     },
