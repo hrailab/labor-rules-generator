@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-17T09:34:10.549Z",
+  "generatedAt": "2026-12-17T19:38:50.203Z",
   "windowDays": 21,
   "items": [
-    {
-      "id": "skku-142932",
-      "school": "성균관대",
-      "title": "2027학년도 2학기 해외파견 교환학생 선발 안내(~01/07(목) 23:59)",
-      "category": "국제",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932&article.offset=0&articleLimit=10",
-      "date": "2026-12-17",
-      "owner": "서원석",
-      "status": "신규"
-    },
     {
       "id": "hyu-1027175",
       "school": "한양대",
@@ -90,16 +80,6 @@
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
       "date": "2026-12-17",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "skku-142902",
-      "school": "성균관대",
-      "title": "2027년 상반기 KOTRA 해외무역관 현장실습학기제 학생 모집 안내",
-      "category": "국제",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902&article.offset=0&articleLimit=10",
-      "date": "2026-12-16",
-      "owner": "서원석",
       "status": "신규"
     },
     {
