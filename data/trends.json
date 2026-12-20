@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:28:00.552Z",
+  "generatedAt": "2026-12-20T08:58:39.336Z",
   "windowDays": 21,
   "items": [
     {
@@ -72,16 +72,16 @@
       "actionable": false
     },
     {
-      "id": "A00002-156794021",
+      "id": "A00002-156794019",
       "dept": "교육부",
       "category": "정책예고",
-      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
       "desc": "",
       "date": "2026-12-16",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794021&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794019&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "owner": "정주원",
       "status": "신규",
-      "priority": "중간",
+      "priority": "낮음",
       "due": null,
       "deadline": null,
       "bg": null,
@@ -92,7 +92,7 @@
       "implication": null,
       "strategy": null,
       "aiGenerated": false,
-      "actionable": true
+      "actionable": false
     },
     {
       "id": "A00002-148977701",
