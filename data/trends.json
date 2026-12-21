@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:02:55.254Z",
+  "generatedAt": "2026-12-21T22:21:37.005Z",
   "windowDays": 21,
   "items": [
     {
@@ -10,29 +10,6 @@
       "desc": "",
       "date": "2026-12-21",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978416&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "정주원",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
-      "id": "A00002-156794712",
-      "dept": "교육부",
-      "category": "정책예고",
-      "title": "전공의 경계를 넘어 인공지능을 배우다, 2026년 대학 인공지능 기본교육 성과공유회 개최",
-      "desc": "",
-      "date": "2026-12-21",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794712&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "owner": "정주원",
       "status": "신규",
       "priority": "낮음",
@@ -166,6 +143,22 @@
   ],
   "excludedItems": [
     {
+      "dept": "교육부",
+      "title": "교육부 2030청년자문단 성과공유회 개최",
+      "desc": "",
+      "date": "2026-12-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794818&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "교육부",
+      "title": "대한민국의 미래를 이끌 청년 인재, 2026년 대한민국 인재상 수여",
+      "desc": "",
+      "date": "2026-12-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794817&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
       "dept": "기획예산처",
       "title": "중앙&middot;지방&middot;교육 재정정보를 한눈에,「모두의 재정」 개통",
       "desc": "기획예산처는 12월 21(월) 중앙&middot;지방&middot;교육 재정정보 통합공개플랫폼 「모두의 재정」 베타서비스를 개시하면서, 이를 기념하기 위한 「모두의 재정」 개통 기념식을 개최하였다. * 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
@@ -195,14 +188,6 @@
       "desc": "",
       "date": "2026-12-21",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978422&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "경미한 갈등은 교육적으로 회복하고, 중대한 학교폭력은 더 엄정하게",
-      "desc": "",
-      "date": "2026-12-21",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794710&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
