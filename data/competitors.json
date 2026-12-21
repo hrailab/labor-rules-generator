@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-12-20T19:13:31.956Z",
+  "generatedAt": "2026-12-21T10:21:55.185Z",
   "windowDays": 21,
   "items": [
+    {
+      "id": "skku-142305",
+      "school": "성균관대",
+      "title": "2027년 1학기 한국농어촌희망재단 「청년창업농장학금」장학생 선발 안내(26.12.1 10:00 ~ 27.1.5 17:00)",
+      "category": "산학협력",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142305&article.offset=0&articleLimit=10",
+      "date": "2026-12-21",
+      "owner": "서원석",
+      "status": "신규"
+    },
     {
       "id": "hyu-1026499",
       "school": "한양대",
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,17 +28,7 @@
       "title": "한양대 정예환 교수, 국제의공학학술대회 신진 연구자상 수상",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027401",
-      "date": "2026-12-20",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027398",
-      "school": "한양대",
-      "title": "한양대 실험실창업혁신단, TeX-Corps 탐색팀 ‘선배 창업기업 벤치마킹 트립’ 개최",
-      "category": "산학협력",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027398",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,7 +38,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "owner": "서원석",
       "status": "신규"
     },
@@ -48,8 +48,18 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323083",
+      "school": "경희대",
+      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
+      "date": "2026-12-21",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -58,7 +68,7 @@
       "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
       "category": "국제",
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "owner": "정주원",
       "status": "신규"
     },
@@ -68,16 +78,6 @@
       "title": "[국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
       "category": "국제",
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323764&menuNo=200316",
-      "date": "2026-12-18",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323083",
-      "school": "경희대",
-      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12월)",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
       "date": "2026-12-18",
       "owner": "이수연",
       "status": "신규"
@@ -95,21 +95,11 @@
     {
       "id": "cau-51380",
       "school": "중앙대",
-      "title": "[합격자 조회] 2027학년도 전반기 1차 (3월 입학) 학부 순수외국인전형 합격자 조회",
+      "title": "[합격자 조회] 2027학년도 전반기 2차 (3월 입학) 학부 순수외국인전형 합격자 조회",
       "category": "국제",
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51380",
       "date": "2026-12-18",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "skku-142932",
-      "school": "성균관대",
-      "title": "2027학년도 2학기 해외파견 교환학생 선발 안내(~01/07(목) 23:59)",
-      "category": "국제",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932&article.offset=0&articleLimit=10",
-      "date": "2026-12-17",
-      "owner": "서원석",
       "status": "신규"
     },
     {
@@ -130,16 +120,6 @@
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51378",
       "date": "2026-12-17",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "skku-142902",
-      "school": "성균관대",
-      "title": "2027년 상반기 KOTRA 해외무역관 현장실습학기제 학생 모집 안내",
-      "category": "국제",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902&article.offset=0&articleLimit=10",
-      "date": "2026-12-16",
-      "owner": "서원석",
       "status": "신규"
     },
     {
