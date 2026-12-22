@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:59:30.228Z",
+  "generatedAt": "2026-12-22T20:45:50.471Z",
   "windowDays": 21,
   "items": [
     {
@@ -100,6 +100,26 @@
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51378",
       "date": "2026-12-17",
       "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "dgu-26767242",
+      "school": "동국대",
+      "title": "2026 동계 대만 국립동화대 단기 프로그램 참가자 추가 선발",
+      "category": "국제",
+      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767242",
+      "date": "2026-12-08",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "dgu-26767211",
+      "school": "동국대",
+      "title": "토플 X 교환학생 할인 및 12월 응시 항공료 지원 이벤트",
+      "category": "국제",
+      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767211",
+      "date": "2026-12-03",
+      "owner": "이수연",
       "status": "신규"
     }
   ]
