@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:49:08.761Z",
+  "generatedAt": "2026-12-22T20:40:00.760Z",
   "windowDays": 21,
   "items": [
     {
@@ -552,22 +552,6 @@
       "desc": "",
       "date": "2026-12-03",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977122&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "[설명자료] 내년 6월 및 8월 수능 모의평가에 AI 인식 차단 워터마크 시험지를 시범 도입한다는 보도는 사실이 아닙니다",
-      "desc": "",
-      "date": "2026-12-02",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977018&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "중기부",
-      "title": "'배민 지역화폐 연동 멈췄다, 공공앱 지원은 차일피일' 보도에 대해 설명드립니다.",
-      "desc": "",
-      "date": "2026-12-02",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976966&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     }
   ]
