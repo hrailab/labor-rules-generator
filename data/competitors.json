@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T22:28:48.053Z",
+  "generatedAt": "2026-12-22T09:59:30.228Z",
   "windowDays": 21,
   "items": [
     {
-      "id": "skku-142305",
+      "id": "skku-143053",
       "school": "성균관대",
-      "title": "2027년 1학기 한국농어촌희망재단 「청년창업농장학금」장학생 선발 안내(26.12.1 10:00 ~ 27.1.5 17:00)",
-      "category": "산학협력",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142305&article.offset=0&articleLimit=10",
-      "date": "2026-12-21",
+      "title": "성균관대학교 인공지능대학원지원사업 행정인력 모집(~12/30(수))",
+      "category": "재정지원",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143053&article.offset=0&articleLimit=10",
+      "date": "2026-12-22",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,17 +18,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-21",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027401",
-      "school": "한양대",
-      "title": "한양대 정예환 교수, 국제의공학학술대회 신진 연구자상 수상",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027401",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,7 +28,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "owner": "서원석",
       "status": "신규"
     },
@@ -48,8 +38,28 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323875",
+      "school": "경희대",
+      "title": "[진행] ★2026-2학기(방학중) 국가근로 모집 공고(국제 장애학생지원센터)★",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323875&menuNo=200316",
+      "date": "2026-12-22",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-22",
+      "owner": "정주원",
       "status": "신규"
     },
     {
@@ -63,31 +73,11 @@
       "status": "신규"
     },
     {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
-      "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-21",
-      "owner": "정주원",
-      "status": "신규"
-    },
-    {
       "id": "khu-323764",
       "school": "경희대",
       "title": "[국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
       "category": "국제",
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323764&menuNo=200316",
-      "date": "2026-12-18",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323856",
-      "school": "경희대",
-      "title": "[국제교류팀] 2027학년도 1학기 글로벌무역인턴십 경희대학교 산학협력트랙 지원 안내",
-      "category": "산학협력",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323856&menuNo=200316",
       "date": "2026-12-18",
       "owner": "이수연",
       "status": "신규"
@@ -103,16 +93,6 @@
       "status": "신규"
     },
     {
-      "id": "khu-323845",
-      "school": "경희대",
-      "title": "[국제캠퍼스 근무] 2027학년도 1학기 연구처 연구진흥팀 연구조원 모집 공고",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323845&menuNo=200316",
-      "date": "2026-12-17",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
       "id": "cau-51378",
       "school": "중앙대",
       "title": "[합격자 발표] 2027학년도 전반기 2차 (3월 입학) 학부 순수외국인전형 합격자 발표 예정 안내",
@@ -120,26 +100,6 @@
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51378",
       "date": "2026-12-17",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "dgu-26767242",
-      "school": "동국대",
-      "title": "2026 동계 대만 국립동화대 단기 프로그램 참가자 추가 선발",
-      "category": "국제",
-      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767242",
-      "date": "2026-12-08",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "dgu-26767211",
-      "school": "동국대",
-      "title": "토플 X 교환학생 할인 및 12월 응시 항공료 지원 이벤트",
-      "category": "국제",
-      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767211",
-      "date": "2026-12-03",
-      "owner": "이수연",
       "status": "신규"
     }
   ]
