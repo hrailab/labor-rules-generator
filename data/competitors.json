@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:46:33.497Z",
+  "generatedAt": "2026-12-23T20:32:40.456Z",
   "windowDays": 21,
   "items": [
     {
@@ -8,16 +8,6 @@
       "title": "성균관대학교 인공지능대학원지원사업 행정인력 모집(~12/30(수))",
       "category": "재정지원",
       "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143053&article.offset=0&articleLimit=10",
-      "date": "2026-12-23",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "skku-143068",
-      "school": "성균관대",
-      "title": "[인공지능혁신융합대학사업단] 2026년 AICOSS 창업 릴레이 전문가 특강 X AWS 생성형 AI에서 에이전틱 AI까지",
-      "category": "산학협력",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143068&article.offset=0&articleLimit=10",
       "date": "2026-12-23",
       "owner": "서원석",
       "status": "신규"
@@ -139,16 +129,6 @@
       "category": "국제",
       "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767242",
       "date": "2026-12-08",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "dgu-26767211",
-      "school": "동국대",
-      "title": "토플 X 교환학생 할인 및 12월 응시 항공료 지원 이벤트",
-      "category": "국제",
-      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767211",
-      "date": "2026-12-03",
       "owner": "이수연",
       "status": "신규"
     }
