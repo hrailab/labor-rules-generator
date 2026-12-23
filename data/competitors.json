@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:45:50.471Z",
+  "generatedAt": "2026-12-23T09:46:33.497Z",
   "windowDays": 21,
   "items": [
     {
@@ -8,7 +8,17 @@
       "title": "성균관대학교 인공지능대학원지원사업 행정인력 모집(~12/30(수))",
       "category": "재정지원",
       "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143053&article.offset=0&articleLimit=10",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "skku-143068",
+      "school": "성균관대",
+      "title": "[인공지능혁신융합대학사업단] 2026년 AICOSS 창업 릴레이 전문가 특강 X AWS 생성형 AI에서 에이전틱 AI까지",
+      "category": "산학협력",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143068&article.offset=0&articleLimit=10",
+      "date": "2026-12-23",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,7 +28,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +38,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,8 +48,38 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "cau-51391",
+      "school": "중앙대",
+      "title": "2026학년도 동계방학 국제처 단축근무 일정 안내",
+      "category": "국제",
+      "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51391",
+      "date": "2026-12-23",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368710",
+      "school": "이화여대",
+      "title": "‘2026 제2회 이화 창업 페스타’ 성료, 여성창업의 도전을 넘어 성장으로",
+      "category": "산학협력",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
+      "date": "2026-12-23",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-23",
+      "owner": "정주원",
       "status": "신규"
     },
     {
@@ -50,16 +90,6 @@
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323875&menuNo=200316",
       "date": "2026-12-22",
       "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
-      "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-22",
-      "owner": "정주원",
       "status": "신규"
     },
     {
