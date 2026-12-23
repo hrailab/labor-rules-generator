@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:31:20.751Z",
+  "generatedAt": "2026-12-23T20:26:28.055Z",
   "windowDays": 21,
   "items": [
     {
@@ -24,6 +24,29 @@
       "strategy": null,
       "aiGenerated": false,
       "actionable": false
+    },
+    {
+      "id": "A00032-156795274",
+      "dept": "중기부",
+      "category": "정책예고",
+      "title": "2027년 창업지원 4조 6,943억 원, 역대 최대 규모",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 24일 「2027년 중앙부처 및 지방정부의 창업지원사업 통합공고」를 실시한다고 밝혔다. 전체 창업지원 예산은 총 4조 6,943억 원이며, 이 중 통합공고 예산은 3조 7,544억 원*이다. * 전체 창업예산에서 계속과제, 인프라 운영비 등 약 9,4...",
+      "date": "2026-12-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795274&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "서원석",
+      "status": "신규",
+      "priority": "중간",
+      "due": null,
+      "deadline": null,
+      "bg": null,
+      "body": null,
+      "eligibility": null,
+      "budget": null,
+      "period": null,
+      "implication": null,
+      "strategy": null,
+      "aiGenerated": false,
+      "actionable": true
     },
     {
       "id": "A00008-156795240",
@@ -340,14 +363,6 @@
       "reason": "relevance"
     },
     {
-      "dept": "중기부",
-      "title": "2027년 중소기업 정책자금 5.25조원 공급",
-      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 23일(수) 2027년 중소기업 정책자금 운용계획을 발표했다. 정책자금은 총 5조 2,506억원을 공급할 계획으로, 융자 4조 2,506억원, 민간 금융기관 대출금 이차보전 1조원(공급 기준)으로 구성된다. 이는 '26년보다 8,193억원(18.5%) ...",
-      "date": "2026-12-22",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794989&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
       "dept": "농식품부",
       "title": "수입참깨 공매의 투명성과 공정성 제고를 위해 지속적으로 제도를 보완하고 있습니다",
       "desc": "",
@@ -521,22 +536,6 @@
       "desc": "",
       "date": "2026-12-04",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977300&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "기획예산처",
-      "title": "2027년 예산 825조 원 확정…양극화 해소·민생안정 대폭 보강",
-      "desc": "",
-      "date": "2026-12-03",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977090&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "교육부",
-      "title": "[설명자료] 교육부는 학교가 안전한 배움터가 될 수 있도록 모든 역량을 집중해 나가겠습니다",
-      "desc": "",
-      "date": "2026-12-03",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977122&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     }
   ]
