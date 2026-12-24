@@ -1,24 +1,14 @@
 {
-  "generatedAt": "2026-12-23T20:32:40.456Z",
+  "generatedAt": "2026-12-24T10:03:12.447Z",
   "windowDays": 21,
   "items": [
-    {
-      "id": "skku-143053",
-      "school": "성균관대",
-      "title": "성균관대학교 인공지능대학원지원사업 행정인력 모집(~12/30(수))",
-      "category": "재정지원",
-      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143053&article.offset=0&articleLimit=10",
-      "date": "2026-12-23",
-      "owner": "서원석",
-      "status": "신규"
-    },
     {
       "id": "hyu-1026499",
       "school": "한양대",
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +18,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,8 +28,48 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368723",
+      "school": "이화여대",
+      "title": "이화, 케냐 모성·신생아 전문의료센터 구축 본격화…글로벌 보건의료 혁신 선도",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368723&article.offset=0&articleLimit=10",
+      "date": "2026-12-24",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368710",
+      "school": "이화여대",
+      "title": "‘2026 제2회 이화 창업 페스타’ 성료, 여성창업의 도전을 넘어 성장으로",
+      "category": "산학협력",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
+      "date": "2026-12-24",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368130",
+      "school": "이화여대",
+      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
+      "category": "국제",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
+      "date": "2026-12-24",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "dgu-26767390",
+      "school": "동국대",
+      "title": "2027-1학기 인바운드 교환학생 기숙사(필동관) 관리조교 선발",
+      "category": "국제",
+      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767390",
+      "date": "2026-12-23",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -53,52 +83,12 @@
       "status": "신규"
     },
     {
-      "id": "ewha-368710",
-      "school": "이화여대",
-      "title": "‘2026 제2회 이화 창업 페스타’ 성료, 여성창업의 도전을 넘어 성장으로",
-      "category": "산학협력",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
-      "date": "2026-12-23",
-      "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "ewha-368130",
-      "school": "이화여대",
-      "title": "이화, 창립 140주년 맞아 글로벌 학술협력 및 북미 동창 네트워크 강화",
-      "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368130&article.offset=0&articleLimit=10",
-      "date": "2026-12-23",
-      "owner": "정주원",
-      "status": "신규"
-    },
-    {
       "id": "khu-323875",
       "school": "경희대",
       "title": "[진행] ★2026-2학기(방학중) 국가근로 모집 공고(국제 장애학생지원센터)★",
       "category": "국제",
       "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323875&menuNo=200316",
       "date": "2026-12-22",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323083",
-      "school": "경희대",
-      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
-      "date": "2026-12-21",
-      "owner": "이수연",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323764",
-      "school": "경희대",
-      "title": "[국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323764&menuNo=200316",
-      "date": "2026-12-18",
       "owner": "이수연",
       "status": "신규"
     },
