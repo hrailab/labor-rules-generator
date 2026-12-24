@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:48:26.720Z",
+  "generatedAt": "2026-12-24T20:27:22.409Z",
   "windowDays": 21,
   "items": [
     {
@@ -228,6 +228,14 @@
       "reason": "relevance"
     },
     {
+      "dept": "기획예산처",
+      "title": "(보도설명) 기획처 조직개편 방안은 결정된 바 없습니다",
+      "desc": "",
+      "date": "2026-12-24",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978780&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
       "dept": "과기정통부",
       "title": "대한민국 과학기술의 자부심, 「리더급 국가과학기술자」 첫 선정",
       "desc": "- 과제를 넘어 ' 사람 ' 에 투자 … 이공계 대표 본보기 확립 - 다양한 국가적 예우 와 함께 세계 최고 수준까지 성장 지원 - - 정책 자문 , 국제기구 활동 , 후학 양성 , 대국민 소통 등 공적 활약 기대 - - 전체 과학기술인 에 대한 사회적...",
@@ -452,14 +460,6 @@
       "reason": "relevance"
     },
     {
-      "dept": "기획예산처",
-      "title": "(보도설명) 미래대응기금 여유자금의 투자대상 등은 자산운용지침을 통해 구체화될 예정입니다.",
-      "desc": "",
-      "date": "2026-12-15",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978324&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
       "dept": "중기부",
       "title": "백년소상공인의 브랜드 강화와 성장을 위한 지원을 강화합니다.",
       "desc": "",
@@ -521,14 +521,6 @@
       "desc": "",
       "date": "2026-12-07",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977411&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "농어촌 기본소득 17→36개 군으로…주민 1인당 월 15만 원 지급",
-      "desc": "",
-      "date": "2026-12-04",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977281&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     }
   ]
