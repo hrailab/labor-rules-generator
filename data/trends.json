@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:27:22.409Z",
+  "generatedAt": "2026-12-25T09:51:28.252Z",
   "windowDays": 21,
   "items": [
     {
@@ -213,6 +213,22 @@
   "excludedItems": [
     {
       "dept": "기획예산처",
+      "title": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.",
+      "desc": "2026.12.24. 매일경제 「 지방 살린다면서 기업유치 예산은 40% 삭감 」 보도 관련입니다 자세한 내용은 첨부파일을 참고하여 주시기 바랍니다.",
+      "date": "2026-12-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795398&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "기획예산처",
+      "title": "(보도설명) 이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.",
+      "desc": "",
+      "date": "2026-12-25",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978782&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "기획예산처",
       "title": "부탄 판매부과금 면제, 내년 2월까지 연장…\"물가부담 완화\"",
       "desc": "",
       "date": "2026-12-24",
@@ -313,14 +329,6 @@
       "desc": "조용범 기획예산처 차관 은 12.23 일 ( 수 ), 세종특별자치시 소재 전통 국악기 제조업체인 ' 류코리아 태을국악기 ' 를 방문하여 「 희망리턴패키지 ( 중기부 ) 」 사업의 집행 현황과 재정지원 성과를 점검 하고 , 현장의 애로사항을 청취하였습니다. *...",
       "date": "2026-12-23",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795171&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "기획예산처",
-      "title": "기획예산처 출범 1주년 평가토론회 개최",
-      "desc": "기획예산처는 12.22.(화) 15시, 세종컨벤션센터 국제회의실에서 기획예산처 출범 1주년 평가토론회를 개최하였습니다. *자세한 내용은 첨부문서를 참고하시기를 바랍니다.",
-      "date": "2026-12-23",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795139&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -442,14 +450,6 @@
       "date": "2026-12-17",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978209&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "confirmed_outcome"
-    },
-    {
-      "dept": "기획예산처",
-      "title": "(보도설명) 국회법상 예산조치가 수반될 경우 정부의견 수렴 절차를 준수하여야 합니다.",
-      "desc": "",
-      "date": "2026-12-16",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978325&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
     },
     {
       "dept": "농식품부",
