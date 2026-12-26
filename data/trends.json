@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:23:42.318Z",
+  "generatedAt": "2026-12-26T09:23:54.049Z",
   "windowDays": 21,
   "items": [
     {
@@ -56,29 +56,6 @@
       "desc": "",
       "date": "2026-12-23",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978635&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "서원석",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
-    {
-      "id": "A00008-156795240",
-      "dept": "농식품부",
-      "category": "정책예고",
-      "title": "청년의 마음을 사로잡은 '천원의 아침밥' 대한민국 청년정책 어워즈 최우수상 수상",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 12 월 23 일 국회 의원 회관에서 개최된 「 2026 대한민국 청년정책 어워즈 」 에서 ' 천원의 아침밥 ' 사업이 공공부문 최우수상을 수상 했다고 밝혔다 . 아울러 2027 년도에는 대학생의 ...",
-      "date": "2026-12-23",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795240&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "owner": "서원석",
       "status": "신규",
       "priority": "낮음",
@@ -225,6 +202,14 @@
       "desc": "",
       "date": "2026-12-25",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978782&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화",
+      "desc": "구제역 중앙사고수습본부 ( 본부장 송미령 농림축산식품부장관 , 이하 ' 중수본 ') 는 1 2 월 25 일 ( 금 ) 충청북도 청주 및 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다 . 1. 발생 상황 ...",
+      "date": "2026-12-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
