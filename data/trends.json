@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:47:25.358Z",
+  "generatedAt": "2026-12-27T19:24:26.304Z",
   "windowDays": 21,
   "items": [
     {
@@ -189,6 +189,14 @@
   ],
   "excludedItems": [
     {
+      "dept": "농식품부",
+      "title": "농촌특화지구, 주민이 직접 운영&middot;관리한다…홍성군서 전국 첫 '주민협정' 인가",
+      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 충남 홍성군이 12 월 28 일 ( 월 ) 홍동면 문산마을과 은하면 대천마을의 주민협정을 인가한다고 밝 혔다 . 2024 년 3 월 「 농촌공간 재구조화 및 재생지원에 관한 법률 」 이 시행된 이...",
+      "date": "2026-12-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795414&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
       "dept": "기획예산처",
       "title": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.",
       "desc": "2026.12.24. 매일경제 「 지방 살린다면서 기업유치 예산은 40% 삭감 」 보도 관련입니다 자세한 내용은 첨부파일을 참고하여 주시기 바랍니다.",
@@ -290,14 +298,6 @@
       "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 12 월 24 일 ( 목 ) 오후 , 농업재해대책상황실에서 김영수 농촌소득에너지정책관 주재로 농촌진흥청과 9 개 시도가 참석한 가운데 한파 및 강설에 따른 재해대비 상황점검 회의를 개최하였다 . 이번 회...",
       "date": "2026-12-24",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795351&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "적극행정으로 지방정부 가축방역 인력 보강",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 지방정부의 가축방역 인력 공백을 해소하기 위해 적극행정위원회 심의 &middot; 의결을 거쳐 , 지방자치단체의 장이 퇴직 수의직 공무원을 가축방역관으로 위촉할 수 있도록 하였다 . 일선 시 &middot; 군에...",
-      "date": "2026-12-24",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795350&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -498,14 +498,6 @@
       "desc": "",
       "date": "2026-12-09",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977601&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "[보도설명] '모두의 AI' KTX 예매 특혜 논란 관련, 코레일의 승차권 예매 연동 기준은 동일하게 적용됩니다.",
-      "desc": "",
-      "date": "2026-12-07",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977411&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     }
   ]
