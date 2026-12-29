@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:07:51.744Z",
+  "generatedAt": "2026-12-29T00:08:28.349Z",
   "windowDays": 21,
   "items": [
     {
@@ -8,7 +8,7 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,7 +18,7 @@
       "title": "한양대 글로벌사회혁신단, 학생 제작 교류회 영상 일본 오사카 이시바시 상점가 유튜브에 게재",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027466",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +28,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,7 +38,7 @@
       "title": "[한국대학신문] 한양대, 외국인 졸업생 1만4868명 배출… 내년 중국 총동문회 출범 추진",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027444",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "owner": "서원석",
       "status": "신규"
     },
@@ -48,18 +48,28 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "owner": "서원석",
       "status": "신규"
     },
     {
-      "id": "khu-323729",
-      "school": "경희대",
-      "title": "[국제교육원(서울)] 2026-6차 겨울 정규 외국어 강좌 모집 공지",
+      "id": "ewha-368723",
+      "school": "이화여대",
+      "title": "이화, 케냐 모성·신생아 전문의료센터 구축 본격화…글로벌 보건의료 혁신 선도",
       "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323729&menuNo=200316",
-      "date": "2026-12-28",
-      "owner": "이수연",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368723&article.offset=0&articleLimit=10",
+      "date": "2026-12-29",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "ewha-368710",
+      "school": "이화여대",
+      "title": "‘2026 제2회 이화 창업 페스타’ 성료, 여성창업의 도전을 넘어 성장으로",
+      "category": "산학협력",
+      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
+      "date": "2026-12-29",
+      "owner": "정주원",
       "status": "신규"
     },
     {
@@ -83,23 +93,13 @@
       "status": "신규"
     },
     {
-      "id": "ewha-368723",
-      "school": "이화여대",
-      "title": "이화, 케냐 모성·신생아 전문의료센터 구축 본격화…글로벌 보건의료 혁신 선도",
+      "id": "khu-323729",
+      "school": "경희대",
+      "title": "[국제교육원(서울)] 2026-6차 겨울 정규 외국어 강좌 모집 공지",
       "category": "국제",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368723&article.offset=0&articleLimit=10",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323729&menuNo=200316",
       "date": "2026-12-28",
-      "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "ewha-368710",
-      "school": "이화여대",
-      "title": "‘2026 제2회 이화 창업 페스타’ 성료, 여성창업의 도전을 넘어 성장으로",
-      "category": "산학협력",
-      "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
-      "date": "2026-12-28",
-      "owner": "정주원",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -140,16 +140,6 @@
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51378",
       "date": "2026-12-17",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "dgu-26767242",
-      "school": "동국대",
-      "title": "2026 동계 대만 국립동화대 단기 프로그램 참가자 추가 선발",
-      "category": "국제",
-      "url": "https://www.dongguk.edu/article/INTEXNOTICE/detail/26767242",
-      "date": "2026-12-08",
-      "owner": "이수연",
       "status": "신규"
     }
   ]
