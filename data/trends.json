@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:48:56.781Z",
+  "generatedAt": "2026-12-29T00:03:18.828Z",
   "windowDays": 21,
   "items": [
     {
@@ -70,29 +70,6 @@
       "strategy": null,
       "aiGenerated": false,
       "actionable": false
-    },
-    {
-      "id": "A00002-156795316",
-      "dept": "교육부",
-      "category": "정책예고",
-      "title": "2027학년도 대학(대학원) 등록금 인상률 산정방법 공고",
-      "desc": "",
-      "date": "2026-12-24",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795316&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "정주원",
-      "status": "신규",
-      "priority": "중간",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": true
     },
     {
       "id": "A00032-148978635",
@@ -212,6 +189,22 @@
   ],
   "excludedItems": [
     {
+      "dept": "교육부",
+      "title": "2026년 국제교육교류 성과 한자리에, 유공자 표창 및 국제교육협력 우수사례 공유",
+      "desc": "",
+      "date": "2026-12-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795686&repCode=A00002&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+      "desc": "◆ 국민성장펀드는 금년 중 개별사업 47 건 (24.7 조원 ) 승인과 간접투자펀드 10 조 원 결성으로 총 34.7 조 원 지원을 결정 → 연간목표 (30 조원 ) 초과달성 - 전체 승인사업 중 절반이 넘는 (57.4%) 27 건이 중소 &middot; ...",
+      "date": "2026-12-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795681&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
       "dept": "기획예산처",
       "title": "제22차 배출권 할당위원회 개최",
       "desc": "기획예산처는 12월 28일 무역보험공사에서 박홍근 장관 주재로 제22차 배출권 할당위원회를 개최하고, &#39;한국형 시장안정화예비분 제도 운영방안&#39;과 &#39;제3차 계획기간 배출권 잔여량 처리방안&#39;을 심의&middot;의결하였습니다. ※ 자세한 내용은 첨부문서를 참고하시기 바랍니다.",
@@ -241,14 +234,6 @@
       "desc": "- 과학기술정보통신부 &middot; 기후 에너지환경부 &middot; 산업통상부 &middot; 원자력안전위원회 공동 개최 - - 과학기술 훈 &middot; 포장 , 대통령 &middot; 국무총리 표창 등 원자력 유공자 16 명 수상 -",
       "date": "2026-12-28",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795598&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "모두아이 성장 기록 ①",
-      "desc": "- 맥락 이해 , 우리 역사 &middot; 문화 질문 등에 대한 답변 오류 개선중 - - 대중교통 길 찾기 &middot; 인공지능 전화 불편 개선 , 내주부터 이음 큐브 에서도 KTX 예매 가능 - - 외식 장소 예약 부터 소상공인 임대차 상담 까지 생생한...",
-      "date": "2026-12-28",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795561&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
