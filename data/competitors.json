@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:08:28.349Z",
+  "generatedAt": "2026-12-29T10:42:47.420Z",
   "windowDays": 21,
   "items": [
     {
@@ -53,6 +53,26 @@
       "status": "신규"
     },
     {
+      "id": "khu-323083",
+      "school": "경희대",
+      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
+      "date": "2026-12-29",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "cau-51399",
+      "school": "중앙대",
+      "title": "[표준입학허가서]2027-1학기 외국인 유학생 표준입학허가서 신청 안내 / 2027-1 Application for Certificate of Admission / 2027-1标准入学许可书申请",
+      "category": "국제",
+      "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51399",
+      "date": "2026-12-29",
+      "owner": "정주원",
+      "status": "신규"
+    },
+    {
       "id": "ewha-368723",
       "school": "이화여대",
       "title": "이화, 케냐 모성·신생아 전문의료센터 구축 본격화…글로벌 보건의료 혁신 선도",
@@ -70,16 +90,6 @@
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
       "date": "2026-12-29",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323083",
-      "school": "경희대",
-      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
-      "date": "2026-12-28",
-      "owner": "이수연",
       "status": "신규"
     },
     {
