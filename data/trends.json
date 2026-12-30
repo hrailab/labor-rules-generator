@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:15:59.133Z",
+  "generatedAt": "2026-12-30T21:01:38.930Z",
   "windowDays": 21,
   "items": [
     {
@@ -26,14 +26,14 @@
       "actionable": false
     },
     {
-      "id": "A00033-156796076",
-      "dept": "과기정통부",
+      "id": "A00032-156796130",
+      "dept": "중기부",
       "category": "정책예고",
-      "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, '대체불가 대한민국' 실현에 속도",
-      "desc": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, '대체불가 대한민국' 실현에 속도 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "title": "4.4조원 범부처 中企 R&D, '돈이 되는 R&D'로 사업화 지원강화 위해 전면 개편",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 30(수) 제17회 과학기술관계장관회의에서 관계부처 합동으로 중소기업 연구개발(이하 R&amp;D)의 사업화 성과 제고를 위한 '「돈이 되는 R&amp;D」로 범부처 중소기업 기술혁신 지원제도(이하 KOSBIR*) 개편방안'을 발표했다. * KOSBI...",
       "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796076&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "이수연",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796130&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "owner": "서원석",
       "status": "신규",
       "priority": "낮음",
       "due": null,
@@ -189,6 +189,14 @@
   ],
   "excludedItems": [
     {
+      "dept": "과기정통부",
+      "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
+      "desc": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796146&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "borderline"
+    },
+    {
       "dept": "기획예산처",
       "title": "제2차 특별성과 포상 등 연말 합동 포상 수여식 개최",
       "desc": "기획예산처는 12월 30일(수) 연말 포상 수여식을 열고, 특별 성과와 적극행정 우수공무원 등 올해 탁월한 성과를 낸 직원들을 포상했습니다. * 자세한 내용은 첨부를 참고해주시길 부탁드립니다.",
@@ -238,10 +246,18 @@
     },
     {
       "dept": "중기부",
-      "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
-      "desc": "정부는 12월 30일「공공분야 AI에이전트 전화상담 긴급 가이드라인」(이하 '가이드라인')을 관계부처 합동으로 마련하였다고 밝혔다. 이번 가이드라인은 이용자를 대신해 전화를 걸어 문의&middot;예약 등을 처리하는 AI에이전트 서비스가 빠르게 확산되면서, 공공기관 상담 현장의 혼선과 상담 노동자의 부...",
+      "title": "중기부, 2027년도 전통시장 및 상점가 활성화 지원사업 2차 모집",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 '2027년도 전통시장 및 상점가 활성화 2차 지원사업' 참여 대상을 12월 31일(목)부터 1월 28일(목)까지 모집한다고 밝혔다. 이번 공고에서는 백년시장과 생활소비형시장 사업에 참여할 전통시장&middot;상점가&middot;골목형상점가 등을 모집한다....",
       "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796081&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796129&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "중기부",
+      "title": "지역을 대표하는 상권 키운다... 중기부, 「2027년 지역상권육성 사업」 모집공고",
+      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 31일(목) 「2027년 지역상권 육성 사업」모집공고를 시행한다고 밝혔다. 지역상권육성 사업은 지역의 고유자원과 민간의 창의성을 결합해 지속가능한 지역 대표상권을 육성하는 사업이다. 그동안 개별 소상공인의 경쟁력 강화에 중점을 둔 지원에서 나아가, 인...",
+      "date": "2026-12-30",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796128&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -306,22 +322,6 @@
       "desc": "",
       "date": "2026-12-29",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978943&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "중기부",
-      "title": "금융 문턱은 낮추고, 성장 기회는 넓힌다 중기부, '27년 소상공인 정책금융 16.7조원 신규 공급",
-      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 29일(화) 2027년 소상공인 정책금융 지원계획을 발표했다. 중기부는 소상공인 정책자금 4조 5,500억원과 지역신용보증재단 신규 보증 12조 1,000억원을 합쳐 총 16조 6,500억원 규모의 정책금융을 신규 공급할 계획이다. 기존 보증의 기한 ...",
-      "date": "2026-12-29",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795876&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "중기부",
-      "title": "'기업성장정책실' 신설 등 중기부 조직 개편안, 국무회의 의결",
-      "desc": "중소벤처기업부(장관 이소영)와 행정안전부(장관 한준호)는 '기업성장정책실'과 '신성장기업정책관' 신설 등을 주요 내용으로 하는 「중소벤처기업부와 그 소속기관 직제 일부개정령안」이 12월 29일(화) 국무회의에서 의결되어 12월 31일(목) 시행될 예정이라고 밝혔다. 이번 조직개편은 기존의 중소기업&mi...",
-      "date": "2026-12-29",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795875&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -499,14 +499,6 @@
       "date": "2026-12-11",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977800&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "confirmed_outcome"
-    },
-    {
-      "dept": "과기정통부",
-      "title": "[보도 설명] 정부가 2031년으로 예정된 양자 내성 암호 전환 시점을 1년 앞당기기 위한 협의에 본격 착수했다는 내용은 사실이 아닙니다.",
-      "desc": "",
-      "date": "2026-12-10",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977636&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
     }
   ]
 }
