@@ -1,30 +1,7 @@
 {
-  "generatedAt": "2026-12-30T21:01:38.930Z",
+  "generatedAt": "2026-12-31T10:08:59.293Z",
   "windowDays": 21,
   "items": [
-    {
-      "id": "A00033-156796077",
-      "dept": "과기정통부",
-      "category": "정책예고",
-      "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
-      "desc": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
-      "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796077&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "owner": "이수연",
-      "status": "신규",
-      "priority": "낮음",
-      "due": null,
-      "deadline": null,
-      "bg": null,
-      "body": null,
-      "eligibility": null,
-      "budget": null,
-      "period": null,
-      "implication": null,
-      "strategy": null,
-      "aiGenerated": false,
-      "actionable": false
-    },
     {
       "id": "A00032-156796130",
       "dept": "중기부",
@@ -189,12 +166,84 @@
   ],
   "excludedItems": [
     {
-      "dept": "과기정통부",
-      "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
-      "desc": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "dept": "기획예산처",
+      "title": "대국민 재정교육 아이디어 공모전 수상작 선정",
+      "desc": "기획예산처는 국민 눈높이에 맞는 재정교육 콘텐츠와 프로그램을 발굴하기 위해 10.30(금)부터 11.27(금)까지 대국민 재정교육 아이디어 공모전을 개최하였고, 수상작 14편을 선정하였다 *자세한 내용은 첨부파일을 참고하시기 바랍니다",
       "date": "2026-12-31",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796146&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "borderline"
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796169&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "첨단 GPU 약 3천장, 산&middot;학&middot;연 과제 공모 개시",
+      "desc": "첨단 GPU 약 3천장, 산&middot;학&middot;연 과제 공모 개시 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "[동정] 과기정통부, 어르신 대상 '모두의 AI' 교육 현장 참관",
+      "desc": "[동정] 과기정통부, 어르신 대상 '모두의 AI' 교육 현장 참관 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796194&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "2025년도 기술무역 규모 436억 달러로 5년 연속 증가",
+      "desc": "2025년도 기술무역 규모 436억 달러로 5년 연속 증가 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796165&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "과기정통부",
+      "title": "[보도설명] 한국형 저궤도 위성통신망 구축을 위한 범부처 추진단의 구체적인 사항은 결정된 바 없습니다",
+      "desc": "",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979099&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "중기부",
+      "title": "「2025년 기준 중소기업실태조사」 결과 발표",
+      "desc": "중소벤처기업부(장관 이소영)는 「2025년 기준 중소기업실태조사」 결과를 발표했다. 중소기업실태조사는 중소기업의 경영 현황을 비롯한 실태 전반을 파악하여 중소기업 지원 정책 수립을 위한 기초자료로 활용하기 위해 매년 시행되고 있다. &lt;2025년 기준 중소기업실태조사 개요&gt; ￭ (법적 근거)...",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796162&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "동물의료 육성&middot;발전 종합계획 시행",
+      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 12 월 30 일 ( 수 ) 정부세종 청사에서 농림축산검역본부 , 시 &middot; 도 담당자 , 대한수의사회 , 한국소비자원 , 동물자유연대 등이 참석한 가운데 「 제 1 차 동물의료 ...",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796270&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "농식품부, 한파 및 강설 대비 상황 점검 회의 개최",
+      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 는 12 월 31 일 ( 목 ) 오후 , 농업재해대책상황실에서 김영수 농촌소득에너지정책관 주재로 농촌진흥청과 9 개 시도가 참석한 가운데 한파 및 강설에 따른 재해대비 상황점검 회의를 개최하였다 . 이번 회...",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796269&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "송미령 농식품부 장관, 공군 제19전투비행단 방문해 장병 노고 격려",
+      "desc": "송미령 농림축산식품부 장관은 12 월 31 일 ( 목 ) 오후 , 산하 공공기관 임원들과 함께 충북 충주시 소재 공군 제 19 전투비행단을 방문해 국토방위에 헌신하는 장병들을 격려하고 위문금품을 전달하였다 . 이번 방문은 영하권의 추운 날씨 속에서도 대한민국 영공을 수호하고 ,...",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796268&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
+    },
+    {
+      "dept": "농식품부",
+      "title": "농식품부는 동물복지진흥원의 신속한 설립을 위해 관련 절차를 차질없이 이행중입니다.",
+      "desc": "",
+      "date": "2026-12-31",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979151&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
+      "reason": "relevance"
     },
     {
       "dept": "기획예산처",
@@ -230,14 +279,6 @@
     },
     {
       "dept": "과기정통부",
-      "title": "딥테크 사업화를 선도하는 우수 기업부설연구소 30개 지정",
-      "desc": "딥테크 사업화를 선도하는 우수 기업부설연구소 30개 지정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
-      "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796079&repCode=A00033&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "과기정통부",
       "title": "[보도설명] &quot;'모두의 AI' 개발에 클로드 코드 썼다&quot; 관련 보도에 대해 설명드립니다.",
       "desc": "",
       "date": "2026-12-30",
@@ -253,51 +294,11 @@
       "reason": "relevance"
     },
     {
-      "dept": "중기부",
-      "title": "지역을 대표하는 상권 키운다... 중기부, 「2027년 지역상권육성 사업」 모집공고",
-      "desc": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 31일(목) 「2027년 지역상권 육성 사업」모집공고를 시행한다고 밝혔다. 지역상권육성 사업은 지역의 고유자원과 민간의 창의성을 결합해 지속가능한 지역 대표상권을 육성하는 사업이다. 그동안 개별 소상공인의 경쟁력 강화에 중점을 둔 지원에서 나아가, 인...",
-      "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796128&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "농식품부 장관, 무주군 농어촌 기본소득 및 신활력플러스 사업 추진상황 현장점검",
-      "desc": "송미령 농림축산식품부 ( 이하 ' 농식품부 ') 장관은 12 월 30 일 ( 수 ) 오후 , 농어촌 기본소득 시범사업 ( 이하 ' 기본소득 ') 시행 지역인 무주군 적상면에서 현장 간담회를 개최하여 기본소득 추진상황과 지역사회에 나타난 변화에 대해 이야기를 나누는...",
-      "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796090&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "우리술의 역사와 문화를 한 권에 담은 '한국의 술' 발간",
-      "desc": "농림축산식품부 ( 장관 송미령 , 이하 ' 농식품부 ') 와 한식진흥원 ( 이사장 이 규민 ) 은 우리술의 역사와 문화 , 양조기술 , 산업의 현재와 미래를 종합적 으로 담은 총서 ' 한국의 술 ' 을 국 &middot; 영문판으로 발간하고 , 12 월 3...",
-      "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796042&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "어려운 내수 여건에도 '코리아 그랜드 페스티벌'로 소비 활성화 온기 확산",
-      "desc": "중소벤처기업부 ( 장관 이소영 , 이하 중기부 ) 는 지난 10 월 29 일 ( 목 ) 부터 11 월 1 5 일 ( 일 ) 까지 * 18 일간 전국에서 열린 대한민국 최대 규모 소비축제인 ' 제 2 회 코리아 그랜드 페스티벌 ( 이하 코그페 )...",
-      "date": "2026-12-30",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796003&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
       "dept": "기획예산처",
       "title": "국민의 아이디어를 담는 전략, 「2026 중장기 국가발전전략 공모전」시상식 개최",
       "desc": "기획예산처는 12.29일(화) 13시 2026 중장기 국가발전전략 공모전 우수작에 대한 발표 심사와 시상식을 개최하였습니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
       "date": "2026-12-29",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795921&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "기획예산처",
-      "title": "국민이 뽑은 '26년 기획예산처 정책 MVP",
-      "desc": "기획예산처는 2026년간 시행한 정책 중 정책성과화 파급효과가 큰 과제를 선장하기 위하여 대국민 투표를 통해 일반국민, 기자단, 전문가를 대상으로 투표를 실시하고 6개 과제를 정책 MVP로 선정하였습니다. ※ 자세한 내용은 첨부파일을 확인하여주시기 바랍니다.",
-      "date": "2026-12-29",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795835&repCode=A00040&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
@@ -354,14 +355,6 @@
       "desc": "",
       "date": "2026-12-28",
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978884&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "relevance"
-    },
-    {
-      "dept": "농식품부",
-      "title": "농식품부는 한식당들의 경영 안정과 외식 소비 활성화를 위해 적극 노력하고 있습니다.",
-      "desc": "",
-      "date": "2026-12-28",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978876&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
     },
     {
