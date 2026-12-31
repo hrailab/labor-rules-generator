@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:30:18.070Z",
+  "generatedAt": "2026-12-31T21:17:39.603Z",
   "windowDays": 21,
   "items": [
     {
@@ -140,6 +140,16 @@
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51401",
       "date": "2026-12-30",
       "owner": "정주원",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323083",
+      "school": "경희대",
+      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
+      "date": "2026-12-29",
+      "owner": "이수연",
       "status": "신규"
     },
     {
