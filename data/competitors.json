@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:11:11.755Z",
+  "generatedAt": "2026-12-31T10:30:18.070Z",
   "windowDays": 21,
   "items": [
     {
@@ -8,7 +8,7 @@
       "title": "한양대 교원 창업기업 솔리비스, 벤처창업진흥 유공 대통령표창 수상",
       "category": "산학협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027464",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "서원석",
       "status": "신규"
     },
@@ -18,7 +18,17 @@
       "title": "[동행한대] 소비자가 인정하는 글로벌 웰니스 브랜드",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1026499",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1027524",
+      "school": "한양대",
+      "title": "한양대 ERICA 유효종 교수, 국제 학술지 ‘JIEC’ 편집위원장 선임",
+      "category": "국제",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027524",
+      "date": "2026-12-31",
       "owner": "서원석",
       "status": "신규"
     },
@@ -28,7 +38,7 @@
       "title": "한양YK인터칼리지 신입생들, 글로벌 난제에 도전… 직접 설계한 해법 MIT에 선보여",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027462",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "서원석",
       "status": "신규"
     },
@@ -38,17 +48,7 @@
       "title": "한양대, 2026 텍스코어 마무리… 실험실창업탐색팀 12팀 전원 완주·6팀 창업",
       "category": "산학협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027513",
-      "date": "2026-12-30",
-      "owner": "서원석",
-      "status": "신규"
-    },
-    {
-      "id": "hyu-1027466",
-      "school": "한양대",
-      "title": "한양대 글로벌사회혁신단, 학생 제작 교류회 영상 일본 오사카 이시바시 상점가 유튜브에 게재",
-      "category": "국제",
-      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027466",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "서원석",
       "status": "신규"
     },
@@ -58,7 +58,7 @@
       "title": "[포토뉴스] 한양대, 나우만재단 공동 국제학술회의 티타임 및 개회식 개최",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027251",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "서원석",
       "status": "신규"
     },
@@ -68,7 +68,7 @@
       "title": "[한국대학신문] 한양대, 외국인 졸업생 1만4868명 배출… 내년 중국 총동문회 출범 추진",
       "category": "국제",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027444",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "서원석",
       "status": "신규"
     },
@@ -78,8 +78,38 @@
       "title": "[연합뉴스] 한양대 예술체육대, 강동문화재단과 협약",
       "category": "대외협력",
       "url": "https://www.newshyu.com/news/articleView.html?idxno=1027131",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "hyu-1027529",
+      "school": "한양대",
+      "title": "[머니투데이] 오윤 교수, 주식 기부 과세제도 개선 관련 코멘트",
+      "category": "대외협력",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027529",
+      "date": "2026-12-31",
+      "owner": "서원석",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323903",
+      "school": "경희대",
+      "title": "[국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323903&menuNo=200316",
+      "date": "2026-12-31",
+      "owner": "이수연",
+      "status": "신규"
+    },
+    {
+      "id": "khu-323930",
+      "school": "경희대",
+      "title": "★★2027-1학기 교수학습개발원(국제C) 교육조교(TA I형) 모집★★",
+      "category": "국제",
+      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323930&menuNo=200316",
+      "date": "2026-12-31",
+      "owner": "이수연",
       "status": "신규"
     },
     {
@@ -88,7 +118,7 @@
       "title": "이화, 케냐 모성·신생아 전문의료센터 구축 본격화…글로벌 보건의료 혁신 선도",
       "category": "국제",
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368723&article.offset=0&articleLimit=10",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "정주원",
       "status": "신규"
     },
@@ -98,18 +128,18 @@
       "title": "‘2026 제2회 이화 창업 페스타’ 성료, 여성창업의 도전을 넘어 성장으로",
       "category": "산학협력",
       "url": "https://www.ewha.ac.kr/ewha/news/ewha-news.do?mode=view&articleNo=368710&article.offset=0&articleLimit=10",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "owner": "정주원",
       "status": "신규"
     },
     {
-      "id": "khu-323083",
-      "school": "경희대",
-      "title": "[교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
+      "id": "cau-51401",
+      "school": "중앙대",
+      "title": "[등록금 납부] 2027학년도 전반기(3월 입학) 학부 순수외국인전형 등록금 납부 안내(Tuition Fee Payment for Spring 2027)",
       "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323083&menuNo=200316",
-      "date": "2026-12-29",
-      "owner": "이수연",
+      "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51401",
+      "date": "2026-12-30",
+      "owner": "정주원",
       "status": "신규"
     },
     {
@@ -120,16 +150,6 @@
       "url": "https://oias.cau.ac.kr/cauoie/under/notice.do?mode=view&articleNo=51399",
       "date": "2026-12-29",
       "owner": "정주원",
-      "status": "신규"
-    },
-    {
-      "id": "khu-323903",
-      "school": "경희대",
-      "title": "[국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
-      "category": "국제",
-      "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/list.do?mode=view&articleNo=323903&menuNo=200316",
-      "date": "2026-12-28",
-      "owner": "이수연",
       "status": "신규"
     },
     {
