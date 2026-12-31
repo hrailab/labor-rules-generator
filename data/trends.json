@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:08:59.293Z",
+  "generatedAt": "2026-12-31T21:11:00.004Z",
   "windowDays": 21,
   "items": [
     {
@@ -484,14 +484,6 @@
       "date": "2026-12-15",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978032&repCode=A00008&repCodeType=정부부처&pWiseMinistry=ministryNews",
       "reason": "relevance"
-    },
-    {
-      "dept": "중기부",
-      "title": "'모두의 창업' 로컬트랙 우수 창업가 13명 선정…대상 상금 1억 원",
-      "desc": "",
-      "date": "2026-12-11",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977800&repCode=A00032&repCodeType=정부부처&pWiseMinistry=ministryNews",
-      "reason": "confirmed_outcome"
     }
   ]
 }
